@@ -811,7 +811,7 @@ window.TRIP = (function () {
       liteSub: '斗兽场 → 古罗马广场 → 祖国祭坛',
       stops: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
       lite: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
-      stay: '罗马', note: '【2026-12-10 调整】这一天唯一的硬约束是顺序：上午进博物馆，大教堂必须排到 13:00 之后。1/20 是周三，教皇例行接见在圣彼得广场举行，上午广场和大教堂都不开，约 13:00 才放人。所以：08:30 出门 → 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟；登穹顶另买票，现场买）→ 15:25 教堂礼品店 → 15:50 梵蒂冈邮局 → 16:10 humilis 鸢尾花首饰（沿 Via della Conciliazione / Borgo Pio）→ 16:35 圣天使城堡（1.5 小时）→ 18:05 回酒店。三个逛店共 1 小时，都在这条步行线上，不折返。低精力版可以不进圣天使城堡内部。周三是否真举行接见以梵蒂冈官方月历为准，但把大教堂放在下午总是稳的。', food: []
+      stay: '罗马', note: '【2026-12-10 调整】这一天唯一的硬约束是顺序：上午进博物馆，大教堂必须排到 13:00 之后。1/20 是周三，教皇例行接见在圣彼得广场举行，上午广场和大教堂都不开，约 13:00 才放人。所以：08:30 出门 → 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟；登穹顶另买票，现场买）→ 15:25 教堂礼品店 → 15:50 梵蒂冈邮局 → 16:15 圣天使城堡（1.5 小时）→ 17:55 回酒店。低精力版可以不进圣天使城堡内部。周三是否真举行接见以梵蒂冈官方月历为准，但把大教堂放在下午总是稳的。', food: []
     },
     {
       n: 4, city: 'rome', title: '博尔盖塞 → 人民广场',
@@ -1169,10 +1169,10 @@ window.TRIP = (function () {
       note: '美术馆出口的书店，立体书是这里的特色。'
     },
     {
-      id: 'shop_humilis_rome', city: 'rome', day: 3,
-      name: 'humilis（鸢尾花首饰）', coord: [41.9029, 12.4614],
+      id: 'shop_humilis_rome', city: 'rome', day: 1,
+      name: 'humilis（西班牙广场店）', coord: [41.9057, 12.4807],
       what: '鸢尾花手链 · 戒指 · 吊坠', price: '—',
-      note: '【2026-12-10 更正】之前在梵蒂冈周边，已挪到 D3，从圣彼得广场沿 Via della Conciliazione / Borgo Pio 走过去就到。⚠️ 坐标取的是梵蒂冈旁宗教饰品店集中区的近似位置，官网（humilis.it）和目录站被地区封锁打不开，门牌号没能核实——到附近用 Google 地图搜 "humilis Roma" 确认，或直接问圣彼得礼品店的人。'
+      note: '【2026-12-10 更正】不在梵蒂冈，是西班牙广场店，就在台阶旁（Via dei Condotti 一侧）。10:00–19:00，一周七天，信息一致度高。最稳的时段 11:00–18:00；西班牙广场人流大，早或晚略好。'
     },
     {
       id: 'shop_fallaci', city: 'florence', day: 6,
@@ -1233,6 +1233,12 @@ window.TRIP = (function () {
       name: 'Navigli 古董市集（Mercatone dell\'Antiquariato）', coord: [45.4516, 9.1755],
       what: '古董 · 二手 · 老物件 · vintage', price: '免费入场',
       note: '⚠️ 只在每月最后一个周日开：2027/1/31 正好是。08:30–18:30，沿 Alzaia Naviglio Grande 从 viale Gorizia 到 via Valenza，近 2 公里、约 380–400 个摊位，via Corsico 和 via Paoli 是 vintage 集中段。M2 Porta Genova 下车。出发前看一眼 navigliogrande.mi.it 确认当月是否照常。'
+    },
+    {
+      id: 'shop_humilis_firenze', city: 'florence', day: 6,
+      name: 'humilis（佛罗伦萨老桥店）', coord: [43.7680, 11.2532],
+      what: '鸢尾花手链 · 戒指 · 吊坠', price: '—',
+      note: '老桥上的分店，09:30–19:00 每天营业。最稳的窗口 15:00–17:00——有实地分享说 17 点后店里几乎没人，正好和「佛罗伦萨人多」的印象相反。避开刚开门的 9:30 和中午高峰。'
     },
     {
       id: 'shop_vivienne_milan', city: 'milan', day: 15,
@@ -1298,13 +1304,14 @@ window.TRIP = (function () {
     shop_bocca_souvenir: { hours: '露天摊位，约 09:00–19:00' },
     shop_sanpietro: { hours: '随圣彼得大教堂，07:00–18:30（冬季至 18:00）' },
     shop_post_vatican: { hours: '约 08:30–18:45，周日休息' },
-    shop_humilis_rome: { hours: '未核实；意大利小店多为 10:00–13:00 / 15:30–19:30' },
+    shop_humilis_rome: { hours: '10:00–19:00，一周七天' },
+    shop_humilis_firenze: { hours: '09:30–19:00，每天营业' },
     shop_borghese_book: { hours: '随美术馆，周二至周日 09:00–19:00' },
     shop_fallaci: { hours: '约 10:00–19:00，周日多休' },
     shop_favilli: { hours: '约 10:00–19:00，13:00–15:00 可能午休' },
     shop_cat_man: { hours: '傍晚才出摊，笔记说 19:00 还在' },
     shop_smn_perfume: { hours: '约 10:00–19:30' },
-    shop_lo_studiolo: { hours: '周四休息；其余日 15:00 后较稳，周日营业未知' },
+    shop_lo_studiolo: { hours: '状态不定（Trip.com 标 Temporarily closed）', off: true, why: '这是老奶奶 Stefania Rinaldi 的个人工作室，会长期外出、时开时关；平台标「临时关闭、营业时间待定」。不排进固定行程，真想去先打电话 +39 328 4090764 确认。只收现金或 PayPal，不刷卡。' },
     shop_annunziata: { hours: '白天营业，约 09:00–19:00' },
     shop_altrimondi: { hours: '约 10:00–13:00 / 15:30–19:30，10:00 前不开' },
     shop_medici_shop: { hours: '随博物馆，周二至周日 08:15–18:30' },
