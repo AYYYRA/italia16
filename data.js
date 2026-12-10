@@ -162,7 +162,7 @@ window.TRIP = (function () {
     {
       id: 'corso_buenos_aires', key: 'corso_buenos_aires', city: 'milan', base: 'milan',
       coord: [45.4762688, 9.2068615],
-      name: '布宜诺斯艾利斯大道', it: 'Corso Buenos Aires', cat: '街区', dur: '2 小时',
+      name: '布宜诺斯艾利斯大道', it: 'Corso Buenos Aires', cat: '街区', dur: '1.5–2 小时',
       desc: '欧洲最长的购物街之一，1.2 公里全是连锁品牌和百货，价格比蒙特拿破仑大街亲民得多。',
       hours: '店铺约 10:00–20:00（周日部分关）', price: '免费',
       booking: { level: 'none' },
@@ -900,7 +900,7 @@ window.TRIP = (function () {
       liteSub: '圣玛利亚感恩教堂 → 《最后的晚餐》 → 下午回酒店',
       stops: ['santa_maria_grazie', 'cenacolo', 'navigli'],
       lite: ['santa_maria_grazie', 'cenacolo', 'navigli'],
-      stay: '米兰', note: '【2026-12-05】周日《最后的晚餐》开馆，今天专程看它。酒店坐 M1 到 Conciliazione（约 15 分钟），步行 5 分钟到感恩圣母堂：先看教堂本体（免费），再按预约场次进壁画（每场 15 分钟，提前 30 分钟到售票处验证件）。出来坐 2 路电车到纳维利运河区，沿运河走一段、吃午饭，下午回酒店。科莫湖已从行程删除，地图上只作为可选一日游保留。', food: []
+      stay: '米兰', note: '【2026-12-10 加市集】周日《最后的晚餐》开馆，今天专程看它。酒店坐 M1 到 Conciliazione（约 15 分钟），步行 5 分钟到感恩圣母堂：先看教堂本体（免费），再按预约场次进壁画（每场 15 分钟，提前 30 分钟到售票处验证件）。出来坐 2 路电车到纳维利运河区——⭐ 1/31 正好是 1 月最后一个周日，运河边就是 Mercatone dell\'Antiquariato 古董市集（08:30–18:30，近 400 个摊位，免费），逛市集和看运河是同一件事。午饭在运河边吃，下午回酒店。科莫湖已从行程删除，地图上只作为可选一日游保留。', food: []
     },
     {
       n: 15, city: 'milan', title: '布宜诺斯艾利斯大道购物', liteTitle: '购物 · 退税',
@@ -908,7 +908,7 @@ window.TRIP = (function () {
       liteSub: '蒙特拿破仑大街 → 文艺复兴百货（顶层办退税）→ 回酒店收拾行李',
       stops: ['corso_buenos_aires'],
       lite: ['corso_buenos_aires'],
-      stay: '米兰', note: '周一《最后的晚餐》和布雷拉都闭馆，正好留给购物：M1 到 San Babila，逛完回到大教堂旁的文艺复兴百货集中办退税（单店满 €154.94，护照随身）。高精力版买得多就先送回酒店（M1 直达），傍晚 M1 到 Cadorna 换 M2 到 Porta Genova 去运河区喝开胃酒；低精力版办完退税就回酒店收拾行李。', food: ['f_princi', 'f_marchesi', 'f_milanese']
+      stay: '米兰', note: '【2026-12-10 加西太后】周一《最后的晚餐》和布雷拉都闭馆，正好留给购物。动线：M1 到 San Babila → 布宜诺斯艾利斯大道往南走 → ⭐ 西太后在 Corso Venezia（同一条轴线，步行约 12 分钟，门牌以官网为准）→ 回到大教堂旁的文艺复兴百货集中办退税（单店满 €154.94，护照随身）。买得多就先送回酒店（M1 直达）；低精力版办完退税就回酒店收拾行李。', food: ['f_princi', 'f_marchesi', 'f_milanese']
     },
     {
       n: 16, city: 'milan', title: '返程 · 马尔彭萨机场',
@@ -946,8 +946,8 @@ window.TRIP = (function () {
     milan: [
       { day: 12, stops: ['duomo_mi', 'galleria'], mode: '高铁 → 地铁 M2 + M1 先回酒店放行李 → M1 直达 Duomo 来回' },
       { day: 13, stops: ['sforza', 'brera', 'brera_district', 'teatro_scala'], mode: '地铁 M1 去 + 步行，M2 + M1 回', liteMode: '地铁 M1 来回 + 步行' },
-      { day: 14, stops: ['santa_maria_grazie', 'cenacolo', 'navigli'], mode: 'M1 + Trenord 直达湖滨，缆车上下山，原路回' },
-      { day: 15, stops: ['corso_buenos_aires'], mode: '地铁 M1 去 + 步行 + 3 路电车，M2 + M1 回', liteMode: '地铁 M1 来回 + 步行' },
+      { day: 14, stops: ['santa_maria_grazie', 'cenacolo', 'navigli'], mode: 'M1 去 Conciliazione，2 路电车到运河区，M2 Porta Genova 回' },
+      { day: 15, stops: ['corso_buenos_aires'], mode: 'M1 到 San Babila，步行沿大道往南再回 Duomo，M1 回', liteMode: '地铁 M1 来回 + 步行' },
       { day: 16, stops: ['milan', 'cadorna', 'mxp'], mode: '地铁 M1 + Malpensa Express' }
     ]
   };
@@ -1227,6 +1227,18 @@ window.TRIP = (function () {
       name: '主岛耳钉摊 / 小猫面具', coord: [45.4342571, 12.3386717],
       what: '耳钉 · 面具', price: '6 对耳钉 €10',
       note: '清单没写具体店名，主岛巷子里这类摊位很多，圣马可周边最集中。'
+    },
+    {
+      id: 'shop_navigli_antiques', city: 'milan', day: 14,
+      name: 'Navigli 古董市集（Mercatone dell\'Antiquariato）', coord: [45.4516, 9.1755],
+      what: '古董 · 二手 · 老物件 · vintage', price: '免费入场',
+      note: '⚠️ 只在每月最后一个周日开：2027/1/31 正好是。08:30–18:30，沿 Alzaia Naviglio Grande 从 viale Gorizia 到 via Valenza，近 2 公里、约 380–400 个摊位，via Corsico 和 via Paoli 是 vintage 集中段。M2 Porta Genova 下车。出发前看一眼 navigliogrande.mi.it 确认当月是否照常。'
+    },
+    {
+      id: 'shop_vivienne_milan', city: 'milan', day: 15,
+      name: '西太后（Vivienne Westwood）', coord: [45.4692899, 9.1995071],
+      what: '服饰 · 首饰 · 经典土星饰品', price: '—',
+      note: '在 Corso Venezia（近 M1 Palestro / Porta Venezia），从布宜诺斯艾利斯大道往南步行约 12 分钟，正好同一条轴线。门牌号以官网 store locator 为准；周三去之前先看一次营业时间。'
     }
   ];
 
