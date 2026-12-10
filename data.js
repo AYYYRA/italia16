@@ -1292,5 +1292,27 @@ window.TRIP = (function () {
       what: 'gelato', price: '—', note: '★4。Via Mazzetta 9a，也在 Santo Spirito / 皮蒂宫一带，和 Passera 相隔 500 米。' }
   ];
 
+  /* 营业时间（2026-12-10 核对；带「约」的是按当地商铺常规判断，出发前以 Google 地图为准） */
+  const SHOP_META = {
+    shop_porta_portese: { hours: '只在周日上午 06:30–14:00', off: true, why: '你在罗马这几天没有周日（1/18 周一落地、1/23 周六离开）' },
+    shop_bocca_souvenir: { hours: '露天摊位，约 09:00–19:00' },
+    shop_sanpietro: { hours: '随圣彼得大教堂，07:00–18:30（冬季至 18:00）' },
+    shop_post_vatican: { hours: '约 08:30–18:45，周日休息' },
+    shop_humilis_rome: { hours: '未核实；意大利小店多为 10:00–13:00 / 15:30–19:30' },
+    shop_borghese_book: { hours: '随美术馆，周二至周日 09:00–19:00' },
+    shop_fallaci: { hours: '约 10:00–19:00，周日多休' },
+    shop_favilli: { hours: '约 10:00–19:00，13:00–15:00 可能午休' },
+    shop_cat_man: { hours: '傍晚才出摊，笔记说 19:00 还在' },
+    shop_smn_perfume: { hours: '约 10:00–19:30' },
+    shop_lo_studiolo: { hours: '周四休息；其余日 15:00 后较稳，周日营业未知' },
+    shop_annunziata: { hours: '白天营业，约 09:00–19:00' },
+    shop_altrimondi: { hours: '约 10:00–13:00 / 15:30–19:30，10:00 前不开' },
+    shop_medici_shop: { hours: '随博物馆，周二至周日 08:15–18:30' },
+    shop_venice_stall: { hours: '摊位，白天到傍晚' },
+    shop_navigli_antiques: { hours: '只在每月最后一个周日 08:30–18:30' },
+    shop_vivienne_milan: { hours: '约 10:00–19:00，周日 11:00–19:00' }
+  };
+  shops.forEach(s => Object.assign(s, SHOP_META[s.id] || {}));
+
   return { cities, hubs, places, food, areas, legs, transit, days, routes, hops, shops, eats };
 })();

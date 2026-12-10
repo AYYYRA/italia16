@@ -961,15 +961,16 @@
       </div>
       <div class="d-content">
         <div class="d-badges">
-          <span class="badge">D${s.day} · ${dayLabel(s.day)}</span>
+          ${s.off ? `<span class="badge">这天去不了</span>` : `<span class="badge">D${s.day} · ${dayLabel(s.day)}</span>`}
           ${s.price ? `<span class="badge">${s.price}</span>` : ''}
         </div>
         <div class="d-facts">
           <div class="d-fact"><div class="k">买什么</div><div class="v">${s.what}</div></div>
           <div class="d-fact"><div class="k">价格</div><div class="v">${s.price || '—'}</div></div>
-          <div class="d-fact"><div class="k">哪天顺路</div><div class="v">D${s.day} · ${dayLabel(s.day)}</div></div>
+          <div class="d-fact"><div class="k">开门时间</div><div class="v">${s.hours || '—'}</div></div>
+          <div class="d-fact"><div class="k">哪天顺路</div><div class="v">${s.off ? '这天去不了' : `D${s.day} · ${dayLabel(s.day)}`}</div></div>
         </div>
-        <div class="d-tip"><b>注意 · </b>${s.note || ''}</div>
+        <div class="d-tip"><b>注意 · </b>${s.note || ''}${s.why ? `<br><b>为什么 · </b>${s.why}` : ''}</div>
         <div class="d-actions">
           ${s.coord ? `<button class="primary" data-act="center">在地图居中</button>
           <a href="https://www.google.com/maps/search/?api=1&query=${s.coord[0]},${s.coord[1]}" target="_blank" rel="noopener">Google Maps</a>`
@@ -1930,19 +1931,19 @@
         ["11:10", "鲜花广场", "40 分钟；早市 14:00 收摊"],
         ["11:55", "午饭", "40 分钟"],
         ["12:40", "犹太区", "1 小时"],
-        ["13:45", "逛店 · humilis 鸢尾花首饰", "20 分钟"],
-        ["14:15", "回酒店收行李", "8 路电车 + FL3 + A 线"]],
+        ["13:45", "回酒店收行李", "8 路电车 + FL3 + A 线"]],
     6: [["08:20", "退房出门", "A 线 → Termini 约 25 分"],
         ["09:30", "高铁到佛罗伦萨", "FR 9414，11:11 到 SMN"],
         ["11:15", "到 SMN，步行到酒店寄行李", "14 分钟；14:00 才开房"],
         ["11:45", "午饭", "40 分钟"],
         ["12:35", "圣母百花大教堂", "1 小时（不含登穹顶）"],
-        ["13:45", "逛店 · Favilli", "20 分钟，Piazza del Duomo 16/R"],
-        ["14:10", "乔托钟楼", "40 分钟"],
-        ["15:00", "老桥", "30 分钟"],
-        ["15:35", "逛店 · Gioielleria R. Fallaci", "20 分钟，老桥 10/R"],
-        ["16:00", "逛店 · 画猫的老爷爷", "20 分钟，老桥尽头，只收现金"],
-        ["16:25", "往回走", "经 SMN 车站，T1 电车到 Fortezza"]],
+        ["13:45", "乔托钟楼", "40 分钟"],
+        ["14:30", "老桥", "30 分钟"],
+        ["15:05", "逛店 · Gioielleria R. Fallaci", "20 分钟，老桥 10/R"],
+        ["15:30", "逛店 · 画猫的老爷爷", "20 分钟，老桥尽头，只收现金"],
+        ["15:55", "往 Duomo 方向走", "步行约 20 分钟"],
+        ["16:20", "逛店 · Favilli", "20 分钟；放到下午是为了避开 13:00–15:00 的午休"],
+        ["16:45", "回酒店", "T1 电车到 Fortezza"]],
     7: [["08:00", "出门", "步行 25 分钟到乌菲兹"],
         ["08:15", "乌菲兹美术馆", "3 小时，从三楼往下看"],
         ["11:30", "午饭", "40 分钟"],
@@ -1963,14 +1964,14 @@
         ["14:45", "回酒店", "T1 电车到 Fortezza"]],
     9: [["08:00", "出门", "步行 20 分钟到学院美术馆"],
         ["08:15", "学院美术馆（大卫像）", "1.5 小时"],
-        ["09:50", "逛店 · Altrimondi", "20 分钟，925 银饰"],
-        ["10:15", "逛店 · 美第奇礼拜堂商店", "20 分钟，冰箱贴备选"],
-        ["10:40", "逛店 · 圣母领报大殿旁饰品小店", "20 分钟，€0.5–1"],
-        ["11:05", "步行过河到皮蒂宫", "约 25 分钟"],
-        ["11:35", "午饭", "40 分钟"],
-        ["12:20", "皮蒂宫", "2 小时，含在 PassePartout 里"],
-        ["14:25", "波波里花园", "1 小时"],
-        ["15:30", "往回走", "T1 电车到 Fortezza"]],
+        ["10:05", "逛店 · Altrimondi", "20 分钟，925 银饰；小店一般 10:00 才开门"],
+        ["10:30", "逛店 · 美第奇礼拜堂商店", "20 分钟，冰箱贴备选"],
+        ["10:55", "逛店 · 圣母领报大殿旁饰品小店", "20 分钟，€0.5–1"],
+        ["11:20", "步行过河到皮蒂宫", "约 25 分钟"],
+        ["11:50", "午饭", "40 分钟"],
+        ["12:35", "皮蒂宫", "2 小时，含在 PassePartout 里"],
+        ["14:40", "波波里花园", "1 小时"],
+        ["15:45", "往回走", "T1 电车到 Fortezza"]],
     10: [["08:35", "退房出门", "People Mover + 步行到 S. Lucia"],
         ["09:20", "高铁到威尼斯", "11:30 到 S. Lucia"],
         ["11:35", "过宪法桥 + People Mover 到酒店寄行李", "约 20 分钟；水上巴士通票已提前网上买好，今天激活"],
@@ -2270,7 +2271,7 @@
 
   /* 当天可顺路买的东西 */
   function shopRow(d) {
-    const list = (T.shops || []).filter(s => s.day === d.n);
+    const list = (T.shops || []).filter(s => s.day === d.n && !s.off);
     if (!list.length) return '';
     return `<div class="shop-box">
       <div class="sch-title">今天想买</div>
