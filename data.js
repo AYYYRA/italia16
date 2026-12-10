@@ -1259,25 +1259,30 @@ window.TRIP = (function () {
   const eats = [
     // —— 罗马 ——
     { id: 'eat_guerra', city: 'rome', day: 1, name: 'Pastificio Guerra', coord: [41.9063938, 12.4808891],
-      what: '意面 · 5 欧一份', price: '€5', note: '1918 年开业的老面厂，Via della Croce 8，西班牙广场步行 3 分钟。午市人多要排队。' },
+      what: '意大利面（有猪润 / 无猪润两种）', price: '€5', note: '笔记说这是全城最便宜的意面档。1918 年开业的老面厂，Via della Croce 8，西班牙广场步行 3 分钟。午市排队。' },
     { id: 'eat_venchi_roma', city: 'rome', day: 1, name: 'Venchi（Via del Corso 335）', coord: [41.900086, 12.4807013],
-      what: '巧克力 · 冰淇淋', price: '小杯约 €3.8', note: '连锁。这家在 Corso 上，离许愿池 2 分钟，和 D1 的动线正好重合。' },
-    { id: 'eat_regoli', city: 'rome', day: 2, name: 'Pasticceria Regoli', coord: [41.8948568, 12.5009038],
-      what: '猪肉包 · 咖啡 · 甜点', price: '猪肉包约 €4.5', note: 'Via dello Statuto 60，Termini 步行 8 分钟。D2 早上在 Termini 换 B 线的路上可以顺带。' },
+      what: '巧克力 · 冰淇淋', price: '小杯 €3.8', note: '连锁。这家在 Corso 上，离许愿池 2 分钟，和 D1 的动线正好重合。' },
+    { id: 'eat_regoli', city: 'rome', day: 2, name: 'Regoli Pasticceria Gelateria Caffè', coord: [41.8948568, 12.5009038],
+      what: '猪肉包 · 咖啡 · 甜点', price: '经典款 €4.5', star: 5,
+      note: '笔记里评为「最好吃的猪肉包」。Via dello Statuto 60，Termini 步行 8 分钟，D2 早上换 B 线时顺路。' },
     { id: 'eat_erbuchetto', city: 'rome', day: 2, name: 'Er Buchetto', coord: [41.9010697, 12.4973792],
-      what: '罗马传统烤猪肉包（panino con la porchetta）', price: '—', note: 'Via di Villa Montalto，Termini 一带的老字号，站柜台吃。' },
+      what: '罗马传统烤猪肉包（porchetta）', price: '经典款 €3.8',
+      note: 'Via di Villa Montalto，Termini 一带的老字号，站柜台吃。比 Regoli 便宜，两家可以二选一。' },
     { id: 'eat_alice_vatican', city: 'rome', day: 3, name: 'Alice Pizza（Via delle Grazie）', coord: [41.9046634, 12.4580223],
-      what: '方形切块披萨', price: '约 €1.1/块', note: '连锁，按重量称。这家在梵蒂冈旁，D3 出博物馆就能吃。' },
+      what: '方形切块披萨', price: '€1.1/块；€8 套餐 = 6 块 + 饮料',
+      note: '连锁，按重量称。这家在梵蒂冈旁，D3 出博物馆就能吃；套餐比单点划算。' },
     { id: 'eat_pastasciutta', city: 'rome', day: 3, name: 'Pastasciutta', coord: [41.9046605, 12.4580774],
-      what: 'Cacio e pepe · Carbonara', price: '—', note: '也在 Via delle Grazie，和 Alice 隔壁，量给得足。D3 午饭首选这一带。' },
+      what: 'Cacio e Pepe · Carbonara', price: 'Cacio e Pepe €7.9 / Carbonara €6.9',
+      note: '也在 Via delle Grazie，和 Alice 隔壁，量给得足。D3 午饭首选这一带。' },
     { id: 'eat_pizza_portese', city: 'rome', day: 5, name: 'Pizza Portese', coord: [41.8843022, 12.4737589],
-      what: '1 欧披萨 · 方形切块', price: '约 €1.4/片', note: '⚠️ 坐标按 Porta Portese 广场估的（OSM 没有这家店），到附近再搜一次。D5 在 Trastevere / 鲜花广场一带。' },
+      what: '方形切块披萨 · 必点玛格丽特、番茄蘑菇', price: '€1.4/片',
+      note: '⚠️ 坐标按 Porta Portese 广场估的（OSM 没有这家店），到附近再搜一次。Trastevere 区，D5 顺路。' },
 
     // —— 威尼斯 ——
     { id: 'eat_arcicchetti', city: 'venice', day: 10, name: 'Arcicchetti Bakaro', coord: [45.4375457, 12.3213081],
-      what: 'cicchetti 小食', price: '€1/个', note: 'Campo dei Tolentini，Piazzale Roma 步行 5 分钟。D10 到站后或 D11 回程都能顺路。' },
+      what: '威尼斯传统 cicchetti 小食', price: '€1/个', note: 'Campo dei Tolentini，Piazzale Roma 步行 5 分钟。D10 到站后或 D11 回程都能顺路。' },
     { id: 'eat_acquaemais', city: 'venice', day: 10, name: 'Acqua e Mais', coord: [45.4373257, 12.3313144],
-      what: '炸海鲜', price: '小盒 €12', note: 'San Polo 1412，里亚托桥附近，站着吃。' },
+      what: '炸海鲜', price: '小盒 €12 / 大盒 €15', note: 'San Polo 1412，里亚托桥附近，站着吃。' },
     { id: 'eat_suso', city: 'venice', day: 10, name: 'Suso Gelatoteca', coord: [45.4377187, 12.3374051],
       what: '手工冰淇淋', price: '单球 €2.5', note: 'San Marco 5453（Calle della Bissa），里亚托到圣马可的路上。排队但快。' },
     { id: 'eat_pastago', city: 'venice', day: 10, name: 'Pasta Go · Espresso', coord: [45.4366766, 12.3399275],
@@ -1285,23 +1290,22 @@ window.TRIP = (function () {
 
     // —— 米兰 ——
     { id: 'eat_venchi_milano', city: 'milan', day: 12, name: 'Venchi（Via Dante 5）', coord: [45.4661893, 9.1847243],
-      what: '巧克力 · 冰淇淋', price: '—', note: '★3.5（连锁，价格扣分）。Via Dante，大教堂到斯福尔扎的必经路上。' },
+      what: '巧克力 · 冰淇淋', price: '小杯约 €3.8', star: 3.5,
+      note: '连锁，评分被价格扣分。Via Dante，大教堂到斯福尔扎的必经路上。' },
     { id: 'eat_ciacco', city: 'milan', day: 12, name: 'Ciacco', coord: [45.4636808, 9.1868221],
-      what: 'gelato · 实验口味', price: '—', note: '★3，以实验口味出名，排队王。Via Spadari，大教堂旁 3 分钟。' },
+      what: 'gelato · 实验口味', star: 3, note: '以实验口味出名，排队王。Via Spadari，大教堂旁 3 分钟。' },
     { id: 'eat_terra', city: 'milan', day: 14, name: 'Terra Gelato', coord: [45.4519052, 9.1802395],
-      what: 'gelato', price: '—', note: '★4.5，味道浓郁，饼干加分。Corso San Gottardo 1，就在纳维利运河区，D14 逛市集时顺路。' },
+      what: 'gelato', star: 4.5, note: '味道浓郁，饼干加分。Corso San Gottardo 1，就在纳维利运河区，D14 逛市集时顺路。' },
     { id: 'eat_pave', city: 'milan', day: 15, name: 'Pavé', coord: [45.462748, 9.2009176],
-      what: 'gelato · 开心果 / 树莓', price: '—', note: '★5，行程里评分最高的一家。Via Cesare Battisti 21，Porta Venezia 一带，D15 购物日顺路。' },
-    { id: 'eat_bottega', city: 'milan', day: 15, name: 'La Bottega del Gelato', coord: [45.4834476, 9.2131734],
-      what: 'gelato', price: '—', note: '★2，水果里塞 gelato 的做法。⚠️ 原笔记明确说「椰子味避雷」。Via Pergolesi 3，离 Corso Buenos Aires 约 1.5 公里。' },
+      what: 'gelato · 开心果 / 树莓', star: 5, note: '行程里评分最高的一家，开心果和树莓最好吃。Via Cesare Battisti 21，Porta Venezia 一带，D15 购物日顺路。' },
 
     // —— 佛罗伦萨 ——
     { id: 'eat_vivoli', city: 'florence', day: 7, name: 'Vivoli', coord: [43.7700297, 11.2602037],
-      what: 'gelato', price: '—', note: '★3.5，水果口味在线、不甜腻。Via Isola delle Stinche，圣十字教堂旁 1 分钟，D7 终点。' },
+      what: 'gelato', star: 3.5, note: '水果口味在线、不甜腻。Via Isola delle Stinche，圣十字教堂旁 1 分钟，D7 终点。' },
     { id: 'eat_passera', city: 'florence', day: 9, name: 'Gelateria della Passera', coord: [43.7671815, 11.2506436],
-      what: 'gelato · mojito 味', price: '—', note: '★5，原笔记作者心里的 No.1，口感清爽。Via Toscanella 15r，Santo Spirito 一带，D9 过河后顺路。' },
+      what: 'gelato · mojito 味', star: 5, note: '笔记作者心里的 No.1，口感清爽；招牌 mojito 味偏酸，不嗜酸的话先试一勺。Via Toscanella 15r，Santo Spirito 一带，D9 过河后顺路。' },
     { id: 'eat_sorbettiera', city: 'florence', day: 9, name: 'La Sorbettiera', coord: [43.765962, 11.2471109],
-      what: 'gelato', price: '—', note: '★4。Via Mazzetta 9a，也在 Santo Spirito / 皮蒂宫一带，和 Passera 相隔 500 米。' }
+      what: 'gelato', star: 4, note: '就在 Passera 旁边，相隔约 300 米、走 4 分钟，两家可以连着吃对比。Via Mazzetta 9a，Santo Spirito / 皮蒂宫一带。' }
   ];
 
   /* 营业时间（2026-12-10 核对；带「约」的是按当地商铺常规判断，出发前以 Google 地图为准） */

@@ -995,11 +995,13 @@
       <div class="d-content">
         <div class="d-badges">
           <span class="badge">D${e.day} · ${dayLabel(e.day)}</span>
+          ${e.star ? `<span class="badge">★${e.star}</span>` : ''}
           ${e.price ? `<span class="badge">${e.price}</span>` : ''}
         </div>
         <div class="d-facts">
           <div class="d-fact"><div class="k">吃什么</div><div class="v">${e.what}</div></div>
           <div class="d-fact"><div class="k">价格</div><div class="v">${e.price || '—'}</div></div>
+          ${e.star ? `<div class="d-fact"><div class="k">笔记评分</div><div class="v">★${e.star} / 5</div></div>` : ''}
           <div class="d-fact"><div class="k">哪天顺路</div><div class="v">D${e.day} · ${dayLabel(e.day)}</div></div>
         </div>
         <div class="d-tip"><b>来自收藏笔记 · </b>${e.note || ''}</div>
@@ -2264,7 +2266,7 @@
       <div class="sch-title">今天想吃</div>
       ${list.map(e => `<div class="shop-row">
         <b>${e.name}</b>
-        <i>${e.what}${e.price ? ' · ' + e.price : ''}</i>
+        <i>${e.star ? '★' + e.star + ' · ' : ''}${e.what}${e.price ? ' · ' + e.price : ''}</i>
       </div>`).join('')}
     </div>`;
   }
