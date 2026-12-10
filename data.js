@@ -257,7 +257,7 @@ window.TRIP = (function () {
       desc: '54 个展厅、七公里展线，从古希腊雕塑（拉奥孔群像）一路走到拉斐尔房间，终点是西斯廷礼拜堂——米开朗基罗在穹顶上画的《创世纪》和祭坛墙上的《最后的审判》。',
       hours: '周一至周六 08:00–20:00（最后入场 18:00）；周日闭馆，每月最后一个周日 09:00–14:00 免费开放（12:30 停止入场）', price: '€20 + €5 预订费（官网合计 €25）；优惠票 €10 + €5',
       booking: { level: 'required', label: '必须预约时段', url: 'https://tickets.museivaticani.va/home', note: '唯一官方购票站是 tickets.museivaticani.va，注意别进同形域名。票不可退改；免费周日人最多且 14:00 清场。' },
-      access: '地铁 A 线 Cipro 站步行 8 分钟（Ottaviano 站 10 分钟）；入口在 Viale Vaticano 城墙边', tip: '从正门进后先直奔西斯廷（早上人少），再倒着往回看；肩膝必须遮盖。'
+      access: '地铁 A 线 Cipro 站步行 8 分钟（Ottaviano 站 10 分钟）；入口在 Viale Vaticano 城墙边', tip: '周三上午接见期间博物馆照常开，正好用来错峰——这也是我们把它排在上午的原因。进馆后先直奔西斯廷（早上人少），再倒着往回看；肩膝必须遮盖。'
     },
     {
       id: 'sanpietro', tier: 'must', key: 'sanpietro', city: 'rome', base: 'rome',
@@ -265,7 +265,7 @@ window.TRIP = (function () {
       desc: '基督教的中心教堂，布拉曼特、米开朗基罗、贝尔尼尼接力建了一百二十年。米开朗基罗设计的穹顶内径 42 米，贝尔尼尼的青铜华盖悬在使徒彼得墓穴正上方。进门右手是《哀悼基督》，唯一一件米开朗基罗署名的作品。',
       hours: '07:00–18:30（冬季至 18:00）；登穹顶 08:00–17:00', price: '教堂免费；登顶电梯 €10，步行 551 级 €8',
       booking: { level: 'recommended', label: '免费票可预约', url: 'https://www.basilicasanpietro.va/', note: '不预约也能进，但安检队伍可能 45–60 分钟。' },
-      access: '圣彼得广场东侧入口；地铁 A 线 Ottaviano 步行 12 分钟', tip: '上午逆光、下午顺光。登顶要在爬完 320 级旋转楼梯后再爬 231 级窄梯，恐高者慎入。'
+      access: '圣彼得广场东侧入口；地铁 A 线 Ottaviano 步行 12 分钟', tip: '⚠️ 周三上午教皇接见，广场和大教堂上午封闭、约 13:00 后才开——所以这一天必须「上午博物馆、下午大教堂」。上午逆光、下午顺光。登顶要在爬完 320 级旋转楼梯后再爬 231 级窄梯，恐高者慎入。'
     },
     {
       id: 'borghese', tier: 'must', key: 'borghese', city: 'rome', base: 'rome',
@@ -811,7 +811,7 @@ window.TRIP = (function () {
       liteSub: '斗兽场 → 古罗马广场 → 祖国祭坛',
       stops: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
       lite: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
-      stay: '罗马', note: '古罗马遗址集中在一片，一天走完不折返。斗兽场订 9:00 场，联票 24 小时有效，帕拉蒂尼山和古罗马广场用的是同一张票，两个版本订法一样。去程地铁 A 线到 Termini 换 B 线到 Colosseo。高精力版上帕拉蒂尼山、下到古罗马广场，从卡比托利欧一侧出来是祖国祭坛，午饭后往南 10 分钟到真理之口，再走 8 分钟坐 B 线 Circo Massimo 回程；低精力版不爬帕拉蒂尼山、不去真理之口，祖国祭坛外围看完沿帝国大道走回 B 线 Colosseo。', food: []
+      stay: '罗马', note: '【2026-12-10 调整】这一天唯一的硬约束是顺序：上午进博物馆，大教堂必须排到 13:00 之后。1/20 是周三，教皇例行接见在圣彼得广场举行，上午广场和大教堂都不开，约 13:00 才放人。所以：08:30 出门 → 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟；登穹顶另买票，现场买）→ 16:15 圣天使城堡 → 17:55 回酒店。两个版本顺序一致，低精力版只是不登穹顶、不进圣天使城堡内部。周三是否真举行接见以梵蒂冈官方月历为准，但把大教堂放在下午总是稳的。', food: []
     },
     {
       n: 4, city: 'rome', title: '博尔盖塞 → 人民广场',
@@ -869,7 +869,7 @@ window.TRIP = (function () {
       stops: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace', 'sospiri'],
       lite: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace'],
       legs: ['l_smn_sl'],
-      stay: '威尼斯', note: '酒店在 Tronchetto 岛：S. Lucia 出站过宪法桥到 Piazzale Roma，坐 People Mover 一站到酒店，约 15 分钟。放下行李就在 Tronchetto 码头上 2 线沿大运河——这一程本身就是游览。高精力版在里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。圣马可大教堂订 14:30 前后的时段（两个版本相同，周三开到 17:15），日落后从 San Marco 码头坐 2 线回酒店。48 小时水上巴士通票今天激活。', food: ['f_domori', 'f_dalmoro']
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】1/27–1/29 整段都在威尼斯狂欢节（2027/1/23–2/9）里，这三件事必须提前办：① 水上巴士通票在 Venezia Unica 官网或 App 提前买（48 小时约 €35、72 小时约 €45，以官网为准），别到码头排队；② 圣马可大教堂和总督宫都要提前订好时段票，狂欢节期间现场基本买不到；③ 里亚托、圣马可一带人流比平时大得多，2 线船舱很挤，背包背前面。动线：S. Lucia 出站过宪法桥到 Piazzale Roma，People Mover 一站到 Tronchetto 岛酒店放行李（约 15 分钟），再回 Tronchetto 码头上 2 线沿大运河到里亚托——这一程本身就是游览。高精力版里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。大教堂订 14:30 前后时段（周三开到 17:15），15:35 逛广场，16:10 进总督宫，17:45 看叹息桥，18:05 从 San Marco 码头坐 2 线回酒店。通票今天激活。', food: ['f_domori', 'f_dalmoro']
     },
     {
       n: 11, city: 'venice', title: '上午玻璃岛 · 下午彩色岛 · 傍晚学院桥', liteTitle: '外岛半日：彩色岛 + 学院桥',
@@ -877,7 +877,7 @@ window.TRIP = (function () {
       liteSub: '睡到自然醒 → 12 线直达 Burano 彩色岛 → 下午回主岛 → 学院桥',
       stops: ['murano', 'burano', 'accademia_bridge', 'santa_margherita'],
       lite: ['murano', 'burano', 'accademia_bridge'],
-      stay: '威尼斯', note: '【2026-11-21 调整】原来一天塞了「两个岛 + 大运河 + 学院桥」四件事，太赶。现在拆成：上午只走 Murano、下午只走 Burano，大运河挪到前一天（1/27 坐 2 线时本来就经过），学院桥放到傍晚回主岛的路上。动线：09:00 出门 → P.le Roma 上 3 线 → Murano（约 30 分）→ 逛 1.5 小时 → 12 线到 Burano（30 分）→ 午饭 + 逛 1.5 小时 → 12 线回 Fondamente Nove（40 分）→ 步行或 1 线到学院桥（16:40）→ 看日落（1 月约 17:00）→ 走到圣玛格丽特广场吃晚饭（5 分钟）→ 20:00 前回酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】这天继续用前一天激活的水上巴士通票（外岛线也在通票里）。狂欢节期间 12 线比平时更满，尽量坐早班。动线：09:00 出门 → P.le Roma 上 3 线 → Murano（约 30 分）→ 逛 1.5 小时 → 12 线到 Burano（30 分）→ 午饭 + 逛 1.5 小时 → 12 线回 Fondamente Nove（40 分）→ 步行或 1 线到学院桥（16:40）→ 看日落（1 月约 17:00）→ 走到圣玛格丽特广场吃晚饭 → 18:15 往回走，18:50 前到酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
     },
     {
       n: 12, city: 'milan', title: '上午高铁去米兰 · 下午大教堂',
