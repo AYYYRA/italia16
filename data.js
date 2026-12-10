@@ -895,13 +895,12 @@ window.TRIP = (function () {
       stay: '米兰', note: '一条线向东北走：酒店坐 M1 到 Conciliazione（约 15 分钟），步行 5 分钟到感恩圣母堂。《最后的晚餐》每场 15 分钟，须提前 30 分钟取票（两个版本同一场次）。出来往北 600 米是斯福尔扎城堡。高精力版穿过森皮奥内公园再向东到布雷拉美术馆（现场买票即可），晚上在布雷拉区吃饭，M2 Lanza 一站到 Cadorna 换 M1 回酒店；低精力版看完城堡从 M1 Cairoli 站直接回酒店。运河区挪到 D15，今天不再南北折返。', food: []
     },
     {
-      n: 14, city: 'como', title: '最后的晚餐 · 圣玛利亚感恩 · 运河区',
+      n: 14, city: 'milan', title: '最后的晚餐 · 圣玛利亚感恩 · 运河区',
       sub: '圣玛利亚感恩教堂 → 《最后的晚餐》 → 纳维利运河区',
-      liteSub: 'Cadorna 坐 Trenord 直达 Como Nord Lago → 缆车上 Brunate → 早点回米兰',
+      liteSub: '圣玛利亚感恩教堂 → 《最后的晚餐》 → 下午回酒店',
       stops: ['santa_maria_grazie', 'cenacolo', 'navigli'],
       lite: ['santa_maria_grazie', 'cenacolo', 'navigli'],
-      legs: ['l_cadorna_como'],
-      stay: '米兰', note: '酒店在 M1 上，从 Cadorna 直达湖滨的 Como Nord Lago 站，比去中央车站换车省事：M1 15 分钟到 Cadorna，Trenord 约 1 小时，出站就是湖（区域火车当天买，两个版本一样）。大教堂在 300 米外，缆车下站步行 5 分钟，7 分钟到山顶 Brunate 看湖。高精力版下午湖边走走，16:00 前后的车回米兰；低精力版不进大教堂，看完湖 14:00 前后就回。', food: []
+      stay: '米兰', note: '【2026-12-05】周日《最后的晚餐》开馆，今天专程看它。酒店坐 M1 到 Conciliazione（约 15 分钟），步行 5 分钟到感恩圣母堂：先看教堂本体（免费），再按预约场次进壁画（每场 15 分钟，提前 30 分钟到售票处验证件）。出来坐 2 路电车到纳维利运河区，沿运河走一段、吃午饭，下午回酒店。科莫湖已从行程删除，地图上只作为可选一日游保留。', food: []
     },
     {
       n: 15, city: 'milan', title: '布宜诺斯艾利斯大道购物', liteTitle: '购物 · 退税',
