@@ -149,7 +149,7 @@
     tab: 'days',
     layers: {
       legs: true, intra: true, poi: true, hub: true,
-      transit: false, food: false, shop: false, shopPins: true
+      transit: false, food: false, shop: false, shopPins: true, eatPins: true
     },
     selected: null
   };
@@ -311,6 +311,7 @@
     food: L.layerGroup(),
     shop: L.layerGroup(),
     shopPins: L.layerGroup(),
+    eatPins: L.layerGroup(),
     labels: L.layerGroup()
   };
 
@@ -927,6 +928,19 @@
     shopCount++;
   });
 
+  /* ---------------- 构建：好吃的（收藏笔记里的店，蓝点） ---------------- */
+  (T.eats || []).forEach(e => {
+    if (!e.coord) return;
+    const m = L.circleMarker(e.coord, {
+      radius: 5, color: '#1F4E8A', weight: 1.6, opacity: .95,
+      fillColor: '#4A90D9', fillOpacity: .95
+    });
+    m._city = e.city;
+    m.on('click', () => buildEatCard(e));
+    m.bindTooltip(`${e.name} · ${e.what}`, { direction: 'top', offset: [0, -6], className: 'tt-name' });
+    G.eatPins.addLayer(m);
+  });
+
   /* 天数 → 日期（D1 = 1/18） */
   function dayLabel(n) {
     const d = 17 + n;
@@ -960,6 +974,38 @@
           ${s.coord ? `<button class="primary" data-act="center">在地图居中</button>
           <a href="https://www.google.com/maps/search/?api=1&query=${s.coord[0]},${s.coord[1]}" target="_blank" rel="noopener">Google Maps</a>`
           : `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name)}" target="_blank" rel="noopener">在 Google Maps 搜</a>`}
+        </div>
+      </div>
+    `);
+  }
+
+  function buildEatCard(e) {
+    const cityName = cityById[e.city] ? cityById[e.city].name : e.city;
+    state._focus = e.coord;
+    openDetail(`
+      <div class="d-hero" style="--c:#1F4E8A">
+        <div class="d-hero-pattern"></div>
+        <div class="d-hero-txt">
+          <div class="d-kicker">好吃的 · ${cityName}</div>
+          <h2>${e.name}</h2>
+          <div class="it-name">${e.what}</div>
+        </div>
+      </div>
+      <div class="d-content">
+        <div class="d-badges">
+          <span class="badge">D${e.day} · ${dayLabel(e.day)}</span>
+          ${e.price ? `<span class="badge">${e.price}</span>` : ''}
+        </div>
+        <div class="d-facts">
+          <div class="d-fact"><div class="k">吃什么</div><div class="v">${e.what}</div></div>
+          <div class="d-fact"><div class="k">价格</div><div class="v">${e.price || '—'}</div></div>
+          <div class="d-fact"><div class="k">哪天顺路</div><div class="v">D${e.day} · ${dayLabel(e.day)}</div></div>
+        </div>
+        <div class="d-tip"><b>来自收藏笔记 · </b>${e.note || ''}</div>
+        <div class="d-actions">
+          ${e.coord ? `<button class="primary" data-act="center">在地图居中</button>
+          <a href="https://www.google.com/maps/search/?api=1&query=${e.coord[0]},${e.coord[1]}" target="_blank" rel="noopener">Google Maps</a>`
+          : `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.name)}" target="_blank" rel="noopener">在 Google Maps 搜</a>`}
         </div>
       </div>
     `);
@@ -1008,7 +1054,7 @@
     Object.keys(G).forEach(gk => {
       if (gk === 'labels') return;
       let want = !!state.layers[gk];
-      if (gk === 'poi' || gk === 'intra' || gk === 'food' || gk === 'shopPins' || gk === 'shop' || gk === 'transit') want = want && detailOK;
+      if (gk === 'poi' || gk === 'intra' || gk === 'food' || gk === 'shopPins' || gk === 'eatPins' || gk === 'shop' || gk === 'transit') want = want && detailOK;
       if (gk === 'poiLabels') want = state.layers.poi && detailOK;
       if (gk === 'hub') want = want && hubOK;
       if (!want) {
@@ -1026,7 +1072,7 @@
     }
 
     // 逐元素按城市过滤
-    [G.poi, G.poiLabels, G.hub, G.intra, G.transit, G.food, G.shop].forEach(group => {
+    [G.poi, G.poiLabels, G.hub, G.intra, G.transit, G.food, G.shop, G.shopPins, G.eatPins].forEach(group => {
       group.eachLayer(l => {
         const cid = l._city;
         if (!cid) return;
@@ -2207,6 +2253,20 @@
     $$('.day', dayList).forEach(el => el.classList.toggle('is-open', +el.dataset.day === state.day));
   }
 
+  /* 当天顺路能吃的（收藏笔记） */
+  function eatRow(d) {
+    const list = (T.eats || []).filter(e => e.day === d.n);
+    if (!list.length) return '';
+    return `<div class="shop-box is-eat">
+      <div class="sch-title">今天想吃</div>
+      ${list.map(e => `<div class="shop-row">
+        <b>${e.name}</b>
+        <i>${e.what}${e.price ? ' · ' + e.price : ''}</i>
+      </div>`).join('')}
+    </div>`;
+  }
+
+
   /* 当天可顺路买的东西 */
   function shopRow(d) {
     const list = (T.shops || []).filter(s => s.day === d.n);
@@ -2310,6 +2370,7 @@
             ${extraRow}
             ${scheduleRow(d)}
             ${shopRow(d)}
+        ${eatRow(d)}
             ${d.note ? `<div class="day-note">${d.note}</div>` : ''}
             ${foodRow}
             <div class="day-actions">
@@ -2443,6 +2504,7 @@
     { key: 'transit', name: '地铁 / 水上巴士 / 电车', sw: '#C9A227', count: () => T.transit.length + ' 条线', group: '交通设施' },
     { key: 'food', name: '餐厅推荐', sw: '#A9812F', count: () => T.food.length + ' 家', group: '周边' },
     { key: 'shopPins', name: '想买的东西', sw: '#E4B94B', count: () => (T.shops || []).length + ' 处', group: '周边' },
+    { key: 'eatPins', name: '好吃的（笔记）', sw: '#4A90D9', count: () => (T.eats || []).length + ' 家', group: '周边' },
     { key: 'shop', name: '购物街区', sw: '#2B4E82', count: () => T.areas.length + ' 片', group: '周边' }
   ];
 
@@ -2522,6 +2584,7 @@
     if (state.layers.transit) rows.push(`<div class="legend-row"><span class="lz lz-line" style="--c:#C9A227"></span>地铁 / 水上巴士</div>`);
     if (state.layers.food) rows.push(`<div class="legend-row"><span class="lz lz-food">${ICON.food}</span>餐厅</div>`);
     if (state.layers.shopPins) rows.push(`<div class="legend-row"><span class="lz lz-dot" style="background:#E4B94B;border:1.5px solid #8A6A1F"></span>想买的东西</div>`);
+    if (state.layers.eatPins) rows.push(`<div class="legend-row"><span class="lz lz-dot" style="background:#4A90D9;border:1.5px solid #1F4E8A"></span>好吃的</div>`);
     if (state.layers.shop) rows.push(`<div class="legend-row"><span class="lz lz-area"></span>购物街区</div>`);
     if (map.getZoom() < 9.8) {
       rows.push(`<div class="legend-hint">放大后显示景点与路线</div>`);
