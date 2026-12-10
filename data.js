@@ -811,7 +811,7 @@ window.TRIP = (function () {
       liteSub: '斗兽场 → 古罗马广场 → 祖国祭坛',
       stops: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
       lite: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'],
-      stay: '罗马', note: '【2026-12-10 调整】这一天唯一的硬约束是顺序：上午进博物馆，大教堂必须排到 13:00 之后。1/20 是周三，教皇例行接见在圣彼得广场举行，上午广场和大教堂都不开，约 13:00 才放人。所以：08:30 出门 → 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟；登穹顶另买票，现场买）→ 15:25 教堂礼品店 → 15:50 梵蒂冈邮局 → 16:15 圣天使城堡（1.5 小时）→ 17:55 回酒店。低精力版可以不进圣天使城堡内部。周三是否真举行接见以梵蒂冈官方月历为准，但把大教堂放在下午总是稳的。', food: []
+      stay: '罗马', note: '【2026-12-10 调整】这一天唯一的硬约束是顺序：上午进博物馆，大教堂必须排到 13:00 之后。1/20 是周三，教皇例行接见在圣彼得广场举行，上午广场和大教堂都不开，约 13:00 才放人。所以：08:30 出门 → 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟；登穹顶另买票，现场买）→ 15:25 教堂礼品店 → 15:50 梵蒂冈邮局 → 16:10 humilis 梵蒂冈店（Via della Conciliazione 49，正好在大道上）→ 16:35 圣天使城堡（1.5 小时）→ 18:05 回酒店。三家店都在同一条步行线上，不折返。低精力版可以不进圣天使城堡内部。周三是否真举行接见以梵蒂冈官方月历为准，但把大教堂放在下午总是稳的。', food: []
     },
     {
       n: 4, city: 'rome', title: '博尔盖塞 → 人民广场',
@@ -1170,9 +1170,15 @@ window.TRIP = (function () {
     },
     {
       id: 'shop_humilis_rome', city: 'rome', day: 1,
-      name: 'humilis（西班牙广场店）', coord: [41.9057, 12.4807],
+      name: 'humilis（西班牙广场店）', coord: [41.9062, 12.4800],
       what: '鸢尾花手链 · 戒指 · 吊坠', price: '—',
-      note: '【2026-12-10 更正】不在梵蒂冈，是西班牙广场店，就在台阶旁（Via dei Condotti 一侧）。10:00–19:00，一周七天，信息一致度高。最稳的时段 11:00–18:00；西班牙广场人流大，早或晚略好。'
+      note: '官网确认地址：Piazza di Spagna, 53 —— 就在台阶旁的购物区里。10:00–19:00，一周七天。最稳时段 11:00–18:00；广场人流大，早或晚略好。'
+    },
+    {
+      id: 'shop_humilis_vatican', city: 'rome', day: 3,
+      name: 'humilis（梵蒂冈店）', coord: [41.9028, 12.4638],
+      what: '鸢尾花手链 · 戒指 · 吊坠', price: '—',
+      note: '官网确认地址：Via della Conciliazione, 49 —— 就在圣彼得广场通往圣天使城堡的那条大道上，D3 的步行线正好穿过，不用绕路。'
     },
     {
       id: 'shop_fallaci', city: 'florence', day: 6,
@@ -1238,7 +1244,7 @@ window.TRIP = (function () {
       id: 'shop_humilis_firenze', city: 'florence', day: 6,
       name: 'humilis（佛罗伦萨老桥店）', coord: [43.7680, 11.2532],
       what: '鸢尾花手链 · 戒指 · 吊坠', price: '—',
-      note: '老桥上的分店，09:30–19:00 每天营业。最稳的窗口 15:00–17:00——有实地分享说 17 点后店里几乎没人，正好和「佛罗伦萨人多」的印象相反。避开刚开门的 9:30 和中午高峰。'
+      note: '官网确认地址：Ponte Vecchio, 51/R —— 就在老桥桥面上。09:30–19:00 每天营业。最稳的窗口 15:00–17:00，有实地分享说 17 点后店里几乎没人。佛罗伦萨另有一家 Borgo San Jacopo 22/R（老桥南岸），顺路遇到也可以进。'
     },
     {
       id: 'shop_vivienne_milan', city: 'milan', day: 15,
@@ -1305,6 +1311,7 @@ window.TRIP = (function () {
     shop_sanpietro: { hours: '随圣彼得大教堂，07:00–18:30（冬季至 18:00）' },
     shop_post_vatican: { hours: '约 08:30–18:45，周日休息' },
     shop_humilis_rome: { hours: '10:00–19:00，一周七天' },
+    shop_humilis_vatican: { hours: '约 10:00–19:00，一周七天' },
     shop_humilis_firenze: { hours: '09:30–19:00，每天营业' },
     shop_borghese_book: { hours: '随美术馆，周二至周日 09:00–19:00' },
     shop_fallaci: { hours: '约 10:00–19:00，周日多休' },
