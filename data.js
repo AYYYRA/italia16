@@ -830,7 +830,7 @@ window.TRIP = (function () {
       liteSub: 'FCO 机场 → Leonardo Express → Termini → 地铁 A 线回酒店，早点休息',
       stops: ['fco', 'termini', 'spagna', 'trevi', 'pantheon', 'navona'],
       legs: ['l_fco_termini'],
-      stay: '罗马', note: '落地日不排景点，全程公共交通：Leonardo Express 直达 Termini（32 分钟），换地铁 A 线 10 站到 Cornelia（18 分钟），连换乘约 1 小时 15 分。高精力版傍晚 A 线 4 站到 Ottaviano，步行 10 分钟看圣彼得广场的夜景，明天要来的地方先认个路。', food: ['f_bonci']
+      stay: '罗马', note: '【2026-12-11 修正】出关 1 小时是常态，05:30 落地接 06:40 的 Leonardo Express 只有 10 分钟缓冲，太紧。现在按 **07:10 那班**排（每 30 分钟一班），07:50 到 Termini 转地铁 A 线，08:30 出门正好。出关特别顺利仍可赶 06:40，但不把它当计划。', food: ['f_bonci']
     },
     {
       n: 2, city: 'rome', title: '梵蒂冈一整天 · 到圣天使城堡',
@@ -885,9 +885,9 @@ window.TRIP = (function () {
       n: 8, city: 'florence', title: '中央市场 · 米开朗基罗广场看日落', liteTitle: '中央市场 · 河对岸',
       sub: '中央市场早午饭 → 圣洛伦佐街区 → 下午河对岸 → 傍晚米开朗基罗广场看日落',
       liteSub: '中央市场 → 下午河对岸 → 傍晚米开朗基罗广场',
-      stops: ['mercato_centrale', 'oltrarno', 'michelangelo', 'san_miniato'],
+      stops: ['mercato_centrale', 'oltrarno', 'san_miniato', 'michelangelo'],
       lite: ['mercato_centrale', 'oltrarno', 'michelangelo'],
-      stay: '佛罗伦萨', note: '【2026-12-10 重排】周一乌菲兹、学院、皮蒂宫全闭，所以上午用市场补上：09:00 中央市场（一楼买、二楼吃，早午饭一起解决）→ 10:30 圣洛伦佐街区随便逛 → 12:00 回酒店休息。**下午才出门**，因为这几个点日落时才好看：15:00 过河到阿尔诺河对岸 → 16:30 上米开朗基罗广场（1 月日落约 17:10）→ 17:30 圣米尼亚托教堂（开到 19:00）→ 18:00 坐 12 / 13 路下山回酒店。', food: []
+      stay: '佛罗伦萨', note: '【2026-12-11 修正】周一乌菲兹、学院、皮蒂宫全闭，所以上午用市场补上：09:15 中央市场（一楼买二楼吃）→ 10:40 圣洛伦佐街区 → **11:15 Trattoria Zà Zà 午饭**（就在市场对面，11:00 刚开门不排队，饭点能排一小时）。12:20 回酒店休息。**下午才出门**，而且顺序改了：原来 17:30 才到圣米尼亚托，但教堂周一到周六 **15:00–18:00** 就关（周日 15:00–17:30），根本来不及。现在先教堂后观景台：15:00 过河 → 15:20 河对岸区 → 16:05 圣米尼亚托（40 分钟）→ 16:55 米开朗基罗广场等日落（1 月约 17:10）→ 17:50 坐 12 / 13 路下山。', food: []
     },
     {
       n: 9, city: 'florence', title: '学院美术馆 · 皮蒂宫 · 波波里', liteTitle: '学院美术馆 · 皮蒂宫',
@@ -971,7 +971,7 @@ window.TRIP = (function () {
     florence: [
       { day: 6, stops: ['duomo_fi', 'campanile', 'ponte_vecchio'], mode: '地铁 + 高铁 → 酒店放行李 → 步行穿老城，T1 电车回酒店', liteMode: '地铁 + 高铁 → 酒店放行李 → 步行，T1 电车回酒店' },
       { day: 7, stops: ['uffizi', 'signoria', 'vecchio', 'santa_croce', 'duomo_fi'], mode: '步行串完，回大教堂登穹顶，T1 电车回酒店' },
-      { day: 8, stops: ['mercato_centrale', 'oltrarno', 'michelangelo', 'san_miniato'], mode: '上午中央市场，下午过河，12 / 13 路公交下山' },
+      { day: 8, stops: ['mercato_centrale', 'oltrarno', 'san_miniato', 'michelangelo'], mode: '上午中央市场，下午过河，12 / 13 路公交下山' },
       { day: 9, stops: ['accademia', 'pitti', 'boboli'], mode: '步行去学院美术馆，过河到皮蒂宫，T1 电车回酒店' }
     ],
     venice: [
@@ -1144,6 +1144,8 @@ window.TRIP = (function () {
       steps: [['walk', '步行到 M1 Bisceglie 站', 7], ['metro', 'M1 → Conciliazione，8 站', 14], ['walk', '步行到感恩圣母堂', 6]], alt: 'Cadorna 站下，步行 10 分钟', taxi: 18 },
     'brera>milan': { sum: '地铁 M2 Lanza → Cadorna 换 M1', min: 35,
       steps: [['walk', '步行到 M2 Lanza 站', 6], ['metro', 'M2 → Cadorna，1 站', 2], ['metro', '换 M1 → Bisceglie，9 站', 15], ['walk', '出站步行到酒店', 7]], taxi: 22 },
+    'milan>sforza': { sum: '地铁 M1 → Cairoli + 步行', min: 30,
+      steps: [['walk', '步行到 M1 Bisceglie 站', 7], ['metro', 'M1 → Cairoli，10 站', 17], ['walk', '出站步行到城堡', 4]], taxi: 20 },
     'sforza>milan': { sum: '地铁 M1 Cairoli → Bisceglie', min: 30,
       steps: [['walk', '步行到 M1 Cairoli 站', 4], ['metro', 'M1 → Bisceglie，10 站', 17], ['walk', '出站步行到酒店', 7]], taxi: 20 },
     'milan>cadorna': { sum: '地铁 M1 → Cadorna', min: 25,
@@ -1359,6 +1361,15 @@ window.TRIP = (function () {
     { id: 'eat_biancolatte', city: 'milan', day: 12, name: 'Biancolatte', coord: [45.4762939, 9.1952049],
       what: '早午餐 · 甜品 · 冰淇淋 · 晚餐', price: '—', star: 5,
       note: 'Via Filippo Turati 30（Repubblica 一带），从大教堂步行约 15 分钟。早午餐、下午茶、晚餐都做，自家的甜品和 gelato 也出名。可以线上订位（官网 Prenota un tavolo）。' },
+    { id: 'eat_fassi', city: 'rome', day: 3, name: 'Gelateria Fassi', coord: [41.8936287, 12.5080247],
+      what: 'gelato · 大米味、柠檬味', price: '两球 €2.7', star: 4.5,
+      note: '1880 年开业的老店，大米味能吃到米粒，柠檬味清爽，可以要免费奶油。Google 4.5 分、1.2 万条评价。Via Principe Eugenio 65，地铁 A 线 Vittorio Emanuele 站旁。' },
+    { id: 'eat_da_fortunata', city: 'rome', day: 5, name: 'Osteria Da Fortunata', coord: [41.8962575, 12.4721098],
+      what: '手擀牛尾意面 · 烤牛肉配土豆', price: '人均 €20–25',
+      note: '百年手工意面店，面在店里现搓。招牌是番茄味牛尾意面。可 walk in 不用预约。Piazza della Cancelleria 87，离鲜花广场 3 分钟。' },
+    { id: 'eat_za_za', city: 'florence', day: 8, name: 'Trattoria Zà Zà', coord: [43.7765273, 11.2545143],
+      what: '焦糖布丁 · 西葫芦大虾意面 · 樱桃番茄牛排', price: '人均 €25–30',
+      note: '中央市场正对面，饭点排得比大教堂还夸张。**错峰就不排队**：11:00 或 18:00 去。分量大，两人点一份主食 + 一个前菜就够。必点焦糖布丁（有人说是世界最好吃）。' },
     { id: 'eat_vivoli', city: 'florence', day: 7, name: 'Vivoli', coord: [43.7700297, 11.2602037],
       what: 'gelato', star: 3.5, note: '水果口味在线、不甜腻。Via Isola delle Stinche，圣十字教堂旁 1 分钟，D7 终点。' },
     { id: 'eat_passera', city: 'florence', day: 9, name: 'Gelateria della Passera', coord: [43.7671815, 11.2506436],
