@@ -919,7 +919,7 @@ window.TRIP = (function () {
       sub: '12:10 发车 → 14:35 到 Milano Centrale → 酒店放行李 → 大教堂与屋顶 → 埃马努埃莱二世拱廊',
       stops: ['centrale', 'duomo_mi', 'galleria'],
       legs: ['l_sl_centrale'],
-      stay: '米兰', note: '早上不再进主岛折返：退房后 People Mover + 步行 15 分钟到 S. Lucia，坐 12:10 的高铁（两个版本同一班车），14:35 到米兰。Centrale 坐 M2 到 Cadorna 换 M1 到 Bisceglie（约 40 分钟）放行李，再坐 M1 直达 Duomo（20 分钟）。大教堂屋顶趁天亮先上，傍晚在拱廊的 Camparino 喝杯开胃酒。', food: ['f_luini', 'f_camparino']
+      stay: '米兰', note: '早上不再进主岛折返：退房后 People Mover + 步行 15 分钟到 S. Lucia，坐 12:10 的高铁（两个版本同一班车），14:35 到米兰。Centrale 坐 M2 到 Cadorna 换 M1 到 Bisceglie（约 40 分钟）放行李，再坐 M1 直达 Duomo（20 分钟）。大教堂屋顶趁天亮先上，17:45 拱廊走一圈，18:20 步行 15 分钟到 Via Turati 30 的 **Biancolatte** 吃晚饭（早午餐/甜品/晚餐都做，可官网订位），20:10 从 Duomo 坐 M1 回酒店。', food: ['f_luini', 'f_camparino']
     },
     {
       n: 13, city: 'milan', title: '斯福尔扎 · 森皮奥内 · 布雷拉', liteTitle: '斯福尔扎城堡 · 布雷拉',
@@ -935,7 +935,7 @@ window.TRIP = (function () {
       liteSub: '《最后的晚餐》→ 教堂 → 下午回酒店',
       stops: ['santa_maria_grazie', 'cenacolo', 'navigli'],
       lite: ['santa_maria_grazie', 'cenacolo', 'navigli'],
-      stay: '米兰', note: '【2026-12-10 按已购票重排】票是 **08:15 场**，必须 **07:45 到售票处验证件**（提前 30 分钟，迟到作废），所以 07:00 出门。看完壁画 08:30 出来，接着看教堂本体（免费，40 分钟）。09:20 出发去运河区——1/31 正好是 1 月最后一个周日，**Navigli 古董市集 08:30 开**，沿运河逛到 12:00，午饭在河边。下午自由：想补就回大教堂一带（骸骨教堂周日不开，所以挪到明天），想歇就回酒店。', food: []
+      stay: '米兰', note: '【2026-12-10 按已购票重排】票是 **08:15 场**，必须 **07:45 到售票处验证件**（提前 30 分钟，迟到作废），所以 07:00 出门。看完壁画 08:30 出来，接着看教堂本体（免费，40 分钟）。09:20 出发去运河区——1/31 正好是 1 月最后一个周日，**Navigli 古董市集 08:30 开**，沿运河逛到 11:20，再走 5 分钟到 **BIVIO 女装店**（Via G. G. Mora 4，每天 11:00–19:30），11:55 午饭在河边。下午自由：想补就回大教堂一带（骸骨教堂周日不开，所以挪到明天），想歇就回酒店。', food: []
     },
     {
       n: 15, city: 'milan', title: '购物 · 退税 · 骸骨教堂', liteTitle: '购物 · 退税',
@@ -943,7 +943,7 @@ window.TRIP = (function () {
       liteSub: '蒙特拿破仑大街 → 文艺复兴百货（顶层办退税）→ 回酒店收拾行李',
       stops: ['corso_buenos_aires', 'san_bernardino'],
       lite: ['corso_buenos_aires'],
-      stay: '米兰', note: '【2026-12-10 加骸骨教堂】周一《最后的晚餐》和布雷拉都闭馆，正好留给购物。10:00 M1 到 San Babila → 布宜诺斯艾利斯大道 → 12:10 西太后（Corso Venezia，同一条轴线）→ 12:55 午饭 → 13:40 文艺复兴百货办退税（单店满 €154.94，护照随身）→ 14:40 圣贝尔纳迪诺骸骨教堂（大教堂东南 350 米，**周一开、周日不开**，所以只能放今天）→ 15:10 回酒店收拾行李。', food: ['f_princi', 'f_marchesi', 'f_milanese']
+      stay: '米兰', note: '【2026-12-10 加骸骨教堂】周一《最后的晚餐》和布雷拉都闭馆，正好留给购物。10:00 M1 到 San Babila → 布宜诺斯艾利斯大道 → **11:55 BIVIO 男女装店（Via Lambro 12）** → 12:30 西太后（Corso Venezia）→ 13:15 午饭 → **14:05 Subdued（Via Borgogna 7）** → 14:35 文艺复兴百货办退税（单店满 €154.94，护照随身）→ 15:25 圣贝尔纳迪诺骸骨教堂（大教堂东南 350 米，**周一开、周日不开**）→ 15:55 回酒店收拾行李。', food: ['f_princi', 'f_marchesi', 'f_milanese']
     },
     {
       n: 16, city: 'milan', title: '返程 · 马尔彭萨机场',
@@ -1285,6 +1285,24 @@ window.TRIP = (function () {
       note: '官网确认地址：Ponte Vecchio, 51/R —— 就在老桥桥面上。09:30–19:00 每天营业。最稳的窗口 15:00–17:00，有实地分享说 17 点后店里几乎没人。佛罗伦萨另有一家 Borgo San Jacopo 22/R（老桥南岸），顺路遇到也可以进。'
     },
     {
+      id: 'shop_bivio_mora', city: 'milan', day: 14,
+      name: 'BIVIO（Porta Ticinese 女装店）', coord: [45.4590677, 9.1809317],
+      what: '设计师二手 · 寄卖（买 / 卖 / 换）', price: '—',
+      note: '米兰第一家二手设计师服饰店，一件件从私人手里收来的，库存天天变。Via Gian Giacomo Mora 4，离纳维利运河 5 分钟。**每天 11:00–19:30**。想「卖」要线上预约，只逛不用。'
+    },
+    {
+      id: 'shop_bivio_lambro', city: 'milan', day: 15,
+      name: 'BIVIO（Porta Venezia 男女装店）', coord: [45.4741144, 9.2097185],
+      what: '设计师二手 · 男女装都有', price: '—',
+      note: '同品牌四家店之一，这家男女装都有。Via Lambro 12，Corso Buenos Aires 南段往北 10 分钟。每天 11:00–19:30。'
+    },
+    {
+      id: 'shop_subdued', city: 'milan', day: 15,
+      name: 'Subdued', coord: [45.4658987, 9.1996073],
+      what: '意大利少女线服饰', price: '—',
+      note: 'Via Borgogna 7，San Babila 旁 2 分钟，从 Corso Venezia 走过来 8 分钟。另一家分店在 Corso Vercelli 16，在西边不顺路。'
+    },
+    {
       id: 'shop_vivienne_milan', city: 'milan', day: 15,
       name: '西太后（Vivienne Westwood）', coord: [45.4692899, 9.1995071],
       what: '服饰 · 首饰 · 经典土星饰品', price: '—',
@@ -1338,6 +1356,9 @@ window.TRIP = (function () {
       what: 'gelato · 开心果 / 树莓', star: 5, note: '行程里评分最高的一家，开心果和树莓最好吃。Via Cesare Battisti 21，Porta Venezia 一带，D15 购物日顺路。' },
 
     // —— 佛罗伦萨 ——
+    { id: 'eat_biancolatte', city: 'milan', day: 12, name: 'Biancolatte', coord: [45.4762939, 9.1952049],
+      what: '早午餐 · 甜品 · 冰淇淋 · 晚餐', price: '—', star: 5,
+      note: 'Via Filippo Turati 30（Repubblica 一带），从大教堂步行约 15 分钟。早午餐、下午茶、晚餐都做，自家的甜品和 gelato 也出名。可以线上订位（官网 Prenota un tavolo）。' },
     { id: 'eat_vivoli', city: 'florence', day: 7, name: 'Vivoli', coord: [43.7700297, 11.2602037],
       what: 'gelato', star: 3.5, note: '水果口味在线、不甜腻。Via Isola delle Stinche，圣十字教堂旁 1 分钟，D7 终点。' },
     { id: 'eat_passera', city: 'florence', day: 9, name: 'Gelateria della Passera', coord: [43.7671815, 11.2506436],
@@ -1366,7 +1387,10 @@ window.TRIP = (function () {
     shop_medici_shop: { hours: '随博物馆，周二至周日 08:15–18:30' },
     shop_venice_stall: { hours: '摊位，白天到傍晚' },
     shop_navigli_antiques: { hours: '只在每月最后一个周日 08:30–18:30' },
-    shop_vivienne_milan: { hours: '约 10:00–19:00，周日 11:00–19:00' }
+    shop_vivienne_milan: { hours: '约 10:00–19:00，周日 11:00–19:00' },
+    shop_bivio_mora: { hours: '每天 11:00–19:30' },
+    shop_bivio_lambro: { hours: '每天 11:00–19:30' },
+    shop_subdued: { hours: '约 10:00–19:30，周日 11:00 开' }
   };
   shops.forEach(s => Object.assign(s, SHOP_META[s.id] || {}));
 
