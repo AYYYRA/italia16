@@ -656,6 +656,67 @@ window.TRIP = (function () {
       access: '缆车终点站出站即村中心', tip: '穿防滑鞋，冬天的石板路会结冰；山顶温度比湖边低 5–8 度。'
     },
     /* ===== 2026-12-10 按行程修改补充 ===== */
+    /* ===== 2026-12-13 v5 新增 ===== */
+    {
+      id: 'terme_caracalla', key: 'terme_caracalla', city: 'rome', base: 'rome',
+      coord: [41.8806379, 12.4923655],
+      name: '卡拉卡拉浴场', it: 'Terme di Caracalla', cat: '古迹', dur: '1.5 小时',
+      desc: '公元 216 年落成的巨型浴场，能同时容纳 1600 人洗浴，是罗马保存最完整的帝国建筑群之一。地面只剩残墙和巨大的拱厅，看的是体量本身。地下的锅炉房、磨坊和密特拉神庙只在不定期夜间专场开放。',
+      hours: '周二–周日 09:00 起，冬季约 16:30 停止入场；周一闭馆',
+      price: '€8（优惠 €2）· 实名票，只在 museiitaliani 官网/app 或现场买',
+      booking: { level: 'none' },
+      tip: '没有导览和免排队服务；入口在 Viale delle Terme di Caracalla 52，B 线 Circo Massimo 站步行 8 分'
+    },
+    {
+      id: 'palazzo_massimo', key: 'palazzo_massimo', city: 'rome', base: 'rome',
+      coord: [41.9016, 12.4985],
+      name: '罗马国家博物馆 · 马西莫宫', it: 'Palazzo Massimo alle Terme', cat: '博物馆', dur: '2 小时',
+      desc: '罗马国家博物馆四个馆里最好的一个，就在 Termini 站旁边。镇馆的是《掷铁饼者》罗马摹本、奥古斯都像和利维亚别墅的整间湿壁画。一票通用四个馆，一周内有效。',
+      hours: '周二–周日 09:00–19:00，18:00 停止入场；周一闭馆',
+      price: '€15 一票四馆，一周有效（Crypta Balbi 暂停开放）',
+      booking: { level: 'none' },
+      tip: '同一张票还能进阿尔滕普斯宫（纳沃纳旁边）、戴克里先浴场（Termini 站内）'
+    },
+    {
+      id: 'san_giovanni_laterano', key: 'san_giovanni_laterano', city: 'rome', base: 'rome',
+      coord: [41.8859, 12.5057],
+      name: '圣若望拉特朗大殿', it: 'San Giovanni in Laterano', cat: '教堂', dur: '45 分钟',
+      desc: '罗马四大特级宗座圣殿之首，教宗在梵蒂冈之前的驻地。内部尺度惊人，巴洛克改装的巨柱和穹顶压得住人。免费，人比圣彼得少得多。',
+      hours: '每天约 07:00–18:30；回廊另收费，周日可能停止开放',
+      price: '免费（回廊约 €4）',
+      booking: { level: 'none' },
+      tip: '对面就是圣阶（Scala Santa），28 级，免费，10 分钟能上去看一眼'
+    },
+    {
+      id: 'sant_ignazio', key: 'sant_ignazio', city: 'rome', base: 'rome',
+      coord: [41.8996, 12.4797],
+      name: '圣伊纳爵堂', it: "Sant'Ignazio di Loyola", cat: '教堂', dur: '20 分钟',
+      desc: '罗马最被低估的一处。天花板上那幅《圣依纳爵的荣耀》是安德烈亚·波佐的透视幻觉画，把平的顶画成一座开向天空的穹顶；教堂其实没有穹顶，只有一个平面。',
+      hours: '每天约 07:30–19:00，午间可能短暂关闭',
+      price: '免费',
+      booking: { level: 'none' },
+      tip: '大厅地上有一块铜盘，站上去看天花板，透视效果最好'
+    },
+    {
+      id: 'via_coronari', key: 'via_coronari', city: 'rome', base: 'rome',
+      coord: [41.9003, 12.4703],
+      name: 'Via dei Coronari 古董街', it: 'Via dei Coronari', cat: '街区', dur: '45 分钟',
+      desc: '连接圣天使桥和纳沃纳的一条直线老街，两侧全是古董、版画、修复家具。文艺复兴时这里是朝圣者去做扇子和念珠的地方，现在还是罗马最像旧城的一条街。',
+      hours: '街道全天；古董店多 10:00–13:00、15:30–19:30，周日下午多数关门',
+      price: '免费',
+      booking: { level: 'none' },
+      tip: '北端就是圣天使桥，南端接 Piazza Navona；下午去才开得齐'
+    },
+    {
+      id: 'scala', key: 'scala', city: 'milan', base: 'milan',
+      coord: [45.46743, 9.18951],
+      name: '斯卡拉歌剧院 + 博物馆', it: 'Teatro alla Scala / Museo Teatrale', cat: '剧院', dur: '1 小时',
+      desc: '1778 年开幕的歌剧院，威尔第和托斯卡尼尼的舞台。旁边就是剧院博物馆，藏有手稿、服装、肖像和乐器，凭博物馆票可以从三楼包厢望进剧场内部。',
+      hours: '博物馆每天 09:30–17:30，最后入场 17:00',
+      price: '博物馆 €12（优惠 €8）；剧场只有无排练、无演出时才可看',
+      booking: { level: 'none' },
+      tip: '从布雷拉步行 8 分钟；1 月是演出季，晚上有场次可另行购票'
+    },
     {
       id: 'santa_maria_popolo', key: 'santa_maria_popolo', city: 'rome', base: 'rome',
       coord: [41.9111, 12.4762],
@@ -841,37 +902,37 @@ window.TRIP = (function () {
       stay: '罗马', note: '【2026-12-10 对调】梵蒂冈从周三挪到 1/19 周二，这样完全避开 1/20 的教皇接见，上午圣彼得也正常开。08:30 出门（A 线 Cornelia → Cipro 3 站）→ 09:00 梵蒂冈博物馆（约 4 小时，西斯廷在路线末尾）→ 13:00 午饭 → 13:45 圣彼得大教堂（安检 30–60 分钟，登穹顶另买票现场买）→ 15:25 教堂礼品店 → 15:50 梵蒂冈邮局 → 16:10 humilis 梵蒂冈店（Via della Conciliazione 49）→ 16:35 圣天使城堡 → 18:05 回酒店。', food: ['f_bonci']
     },
     {
-      n: 3, city: 'rome', title: '古罗马一整天 · 斗兽场到竞技场', liteTitle: '古罗马 · 斗兽场与古罗马广场',
-      sub: '斗兽场 → 古罗马广场 → 帕拉蒂尼山 → 真理之口 → 马西莫斯竞技场',
-      liteSub: '斗兽场 → 古罗马广场 → 真理之口',
-      stops: ['colosseo', 'foro', 'palatino', 'bocca_verita', 'circus_maximus'],
-      lite: ['colosseo', 'foro', 'bocca_verita'],
-      stay: '罗马', note: '【2026-12-10 对调】斗兽场落在 1/20 周三。订 9:00 场，联票 24 小时有效，古罗马广场和帕拉蒂尼山用同一张票。去程 A 线到 Termini 换 B 线到 Colosseo。09:00 斗兽场 → 10:50 古罗马广场 → 12:30 午饭 → 13:15 帕拉蒂尼山 → 14:25 真理之口 → 15:10 逛店 → 15:35 马西莫斯竞技场 → 16:15 回。', food: []
+      n: 3, city: 'rome', title: '古罗马一整天 · 斗兽场到卡比托利欧', liteTitle: '古罗马 · 斗兽场与卡比托利欧',
+      sub: '斗兽场 → 古罗马广场 → 帕拉蒂尼山 → 真理之口 → 马西莫斯竞技场 → 卡比托利欧博物馆',
+      liteSub: '斗兽场 → 古罗马广场 → 真理之口 → 卡比托利欧',
+      stops: ['colosseo', 'foro', 'palatino', 'bocca_verita', 'circus_maximus', 'campidoglio'],
+      lite: ['colosseo', 'foro', 'bocca_verita', 'campidoglio'],
+      stay: '罗马', note: '【2026-12-10 对调】斗兽场落在 1/20 周三。订 9:00 场，联票 24 小时有效，古罗马广场和帕拉蒂尼山用同一张票。去程 A 线到 Termini 换 B 线到 Colosseo。09:00 斗兽场 → 10:50 古罗马广场 → 12:30 午饭 → 13:15 帕拉蒂尼山 → 14:25 真理之口 → 15:10 逛店 → 15:25 马西莫斯竞技场 → 15:50 步行上山 → 16:05 卡比托利欧博物馆（1 小时 50 分，6–25 岁非居民 €9.50，现场买）→ 18:05 下山 → 18:30 Gelateria Fassi → 19:20 晚饭。', food: []
     },
     {
       n: 4, city: 'rome', title: '博尔盖塞 · 苹丘 · 人民广场', liteTitle: '博尔盖塞 · 公园 · 人民广场',
-      sub: '博尔盖塞美术馆 → 博尔盖塞公园 → 苹丘平台 → 人民广场 → 人民圣母堂（卡拉瓦乔）',
-      liteSub: '博尔盖塞美术馆 → 公园 → 人民广场',
-      stops: ['borghese', 'borghese_park', 'piazza_popolo', 'santa_maria_popolo'],
+      sub: '博尔盖塞美术馆 → 博尔盖塞公园 → 苹丘平台 → 人民广场 → 人民圣母堂 → 圣天使桥 → Via dei Coronari',
+      liteSub: '博尔盖塞美术馆 → 公园 → 人民广场 → 圣天使桥',
+      stops: ['borghese', 'borghese_park', 'piazza_popolo', 'santa_maria_popolo', 'via_coronari'],
       lite: ['borghese', 'borghese_park', 'piazza_popolo'],
-      stay: '罗马', note: '【2026-12-10 加内容】原来这天只有博尔盖塞，半天就完。现在补上公园到人民广场这一条下坡线：09:00 博尔盖塞（限时 2 小时，周四开）→ 11:05 美术馆书店 → 11:30 公园 → 12:35 午饭 → 13:20 苹丘平台（Pincio，看罗马全景）→ 13:45 人民广场 → 14:20 人民圣母堂（卡拉瓦乔两幅，免费，投币开灯 €1）→ 15:00 从 Flaminio 坐 A 线回酒店。去程 A 线 Cornelia → Spagna 7 站。', food: ['f_giolitti', 'f_santeustachio', 'f_armando']
+      stay: '罗马', note: '【2026-12-10 加内容】原来这天只有博尔盖塞，半天就完。现在补上公园到人民广场这一条下坡线：09:00 博尔盖塞（限时 2 小时，周四开）→ 11:05 美术馆书店 → 11:30 公园 → 12:35 午饭 → 13:20 苹丘平台（Pincio，看罗马全景）→ 13:45 人民广场 → 14:20 人民圣母堂（卡拉瓦乔两幅，免费，投币开灯 €1）→ 15:10 圣天使桥 + 台伯河（40 分钟）→ 15:55 Via dei Coronari 古董街（45 分钟，古董店 15:30 后才开得齐，桥头就是街口）→ 16:45 从 Lepanto 坐 A 线回酒店。去程 A 线 Cornelia → Spagna 7 站。', food: ['f_giolitti', 'f_santeustachio', 'f_armando']
     },
     {
-      n: 5, city: 'rome', title: '鲜花广场 · 犹太区 · 卡比托利欧', liteTitle: '鲜花广场 · 犹太区',
-      sub: '鲜花广场早市 → 犹太区 → 卡比托利欧博物馆 → 下午自由 → 傍晚 Trastevere 晚饭',
-      liteSub: '鲜花广场早市 → 犹太区 → 下午回酒店休息',
-      stops: ['campo_fiori', 'jewish_ghetto', 'campidoglio'],
-      lite: ['campo_fiori', 'jewish_ghetto'],
-      stay: '罗马', note: '【2026-12-10 重排】按你们说的，老城不必占一整个白天：早上逛市场、看犹太区，上午后半进卡比托利欧（2 小时，现场买票不用抢），午饭后就回酒店歇着，傍晚再出来去 Trastevere 吃晚饭。鲜花广场早市周一至周六开、14:00 收摊，所以要早去。卡比托利欧在大教堂背后，从犹太区步行 10 分钟。', food: ['f_roscioli', 'f_daenzo']
+      n: 5, city: 'rome', title: '鲜花广场 · 卡拉卡拉 · 拉特朗 · 国家博物馆', liteTitle: '鲜花广场 · 卡拉卡拉浴场',
+      sub: '鲜花广场早市 → 卡拉卡拉浴场 → 圣若望拉特朗大殿 → 罗马国家博物馆（马西莫宫）',
+      liteSub: '鲜花广场早市 → 卡拉卡拉浴场 → 马西莫宫',
+      stops: ['campo_fiori', 'terme_caracalla', 'san_giovanni_laterano', 'palazzo_massimo'],
+      lite: ['campo_fiori', 'terme_caracalla', 'palazzo_massimo'],
+      stay: '罗马', note: '【2026-12-13 大改】犹太区和 Trastevere 整段去掉（不想晚上在街区里走）。改成三个馆，按地理位置串成一条线：09:00 鲜花广场早市（40 分钟）→ 10:20 卡拉卡拉浴场（1.5 小时；周一闭馆、冬季 16:30 前就停止入场，所以必须放上午）→ 12:40 B 线 Circo Massimo → Colosseo → 13:10 圣若望拉特朗大殿（免费，45 分钟）→ 14:30 罗马国家博物馆·马西莫宫（2 小时，就在 Termini 站旁，19:00 才关，放最后最灵活）→ 16:35 A 线回酒店。', food: ['f_roscioli', 'f_daenzo']
     },
     {
       n: 6, city: 'florence', title: '高铁去佛罗伦萨 · 老城初走', liteTitle: '高铁去佛罗伦萨 · 老城',
-      sub: '09:30 发车 → 11:11 到 → 圣母百花（外观）→ 乔托钟楼 → 老桥 → 逛店',
-      liteSub: '09:30 发车 → 11:11 到 → 圣母百花 → 老桥',
+      sub: '09:30 发车 → 11:11 到 → 老桥逛店（先排画猫老爷爷）→ 圣母百花外观 + 洗礼堂 → 乔托钟楼',
+      liteSub: '09:30 发车 → 11:11 到 → 老桥 → 圣母百花 → 钟楼',
       stops: ['smn', 'duomo_fi', 'campanile', 'ponte_vecchio'],
       lite: ['smn', 'duomo_fi', 'ponte_vecchio'],
       legs: ['l_termini_smn'],
-      stay: '佛罗伦萨', note: '【2026-12-10 调整】换城日不排任何需要预约时段的项目——火车晚点是常态。所以这天的圣母百花只逛外观和洗礼堂，**登穹顶挪到 1/24**（那天下午 15:45 的时段）。乔托钟楼不用时段，凭 Brunelleschi Pass 直接上，放在今天。动线：11:11 到站 → 11:30 酒店寄行李 → 12:00 午饭 → 12:45 大教堂外观 + 洗礼堂 → 13:35 乔托钟楼（414 级）→ 14:25 老桥 → 15:05 Fallaci → 15:30 humilis 老桥店 → 15:55 画猫的老爷爷 → 16:20 走回 Duomo 方向 → 16:45 Favilli → 17:10 回酒店。', food: ['f_antico', 'f_vivoli']
+      stay: '佛罗伦萨', note: '【2026-12-10 调整】换城日不排任何需要预约时段的项目——火车晚点是常态。所以这天的圣母百花只逛外观和洗礼堂，**登穹顶挪到 1/24**（那天下午 15:45 的时段）。乔托钟楼不用时段，凭 Brunelleschi Pass 直接上，放在今天。动线：11:11 到站 → 11:30 酒店寄行李 → 12:00 午饭 → 12:50 先过老桥 → 13:20 画猫的老爷爷（约 13:00 开摊，早到号最小）→ 13:45 Fallaci → 14:10 Favilli → 14:50 圣母百花外观 + 洗礼堂（现场票）→ 15:40 乔托钟楼（414 级，现场票）→ 16:35 回酒店。', food: ['f_antico', 'f_vivoli']
     },
     {
       n: 7, city: 'florence', title: '乌菲兹 · 领主广场 · 登穹顶', liteTitle: '艺术日：乌菲兹 · 下午休息',
@@ -887,7 +948,7 @@ window.TRIP = (function () {
       liteSub: '中央市场 → 下午河对岸 → 傍晚米开朗基罗广场',
       stops: ['mercato_centrale', 'oltrarno', 'san_miniato', 'michelangelo'],
       lite: ['mercato_centrale', 'oltrarno', 'michelangelo'],
-      stay: '佛罗伦萨', note: '【2026-12-11 修正】周一乌菲兹、学院、皮蒂宫全闭，所以上午用市场补上：09:15 中央市场（一楼买二楼吃）→ 10:40 圣洛伦佐街区 → **11:15 Trattoria Zà Zà 午饭**（就在市场对面，11:00 刚开门不排队，饭点能排一小时）。12:20 回酒店休息。**下午才出门**，而且顺序改了：原来 17:30 才到圣米尼亚托，但教堂周一到周六 **15:00–18:00** 就关（周日 15:00–17:30），根本来不及。现在先教堂后观景台：15:00 过河 → 15:20 河对岸区 → 16:05 圣米尼亚托（40 分钟）→ 16:55 米开朗基罗广场等日落（1 月约 17:10）→ 17:50 坐 12 / 13 路下山。', food: []
+      stay: '佛罗伦萨', note: '【2026-12-11 修正】周一乌菲兹、学院、皮蒂宫全闭，所以上午用市场补上：09:15 中央市场（一楼买二楼吃）→ 10:40 圣洛伦佐街区 → **11:15 Trattoria Zà Zà 午饭**（就在市场对面，11:00 刚开门不排队，饭点能排一小时）。12:20 回酒店休息。**下午才出门**，而且顺序改了：原来 17:30 才到圣米尼亚托，但教堂周一到周六 **15:00–18:00** 就关（周日 15:00–17:30），根本来不及。现在先教堂后观景台，再把出门提前到 14:45：14:45 过河 → 15:15 河对岸区（30 分钟）→ 16:15 圣米尼亚托（30 分钟，关门前先进去）→ 17:00 米开朗基罗广场等日落（1 月约 17:15）→ 17:55 坐 12 / 13 路下山。', food: []
     },
     {
       n: 9, city: 'florence', title: '学院美术馆 · 皮蒂宫 · 波波里', liteTitle: '学院美术馆 · 皮蒂宫',
@@ -899,20 +960,20 @@ window.TRIP = (function () {
     },
     {
       n: 10, city: 'venice', title: '高铁去威尼斯 · 大运河到圣马可',
-      sub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线沿大运河到里亚托 → 圣马可广场 → 大教堂 → 总督宫 → 叹息桥',
-      liteSub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线直达圣马可 → 大教堂 → 总督宫 → 叹息桥',
+      sub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线沿大运河到里亚托 → 圣马可大教堂（免票排队）→ 沉船书店 → 总督宫外观 → 叹息桥',
+      liteSub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线直达圣马可 → 大教堂 → 叹息桥',
       stops: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace', 'sospiri'],
       lite: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace'],
       legs: ['l_smn_sl'],
-      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】1/27–1/29 整段都在威尼斯狂欢节（2027/1/23–2/9）里，这三件事必须提前办：① 水上巴士通票在 Venezia Unica 官网或 App 提前买（48 小时约 €35、72 小时约 €45，以官网为准），别到码头排队；② 圣马可大教堂和总督宫都要提前订好时段票，狂欢节期间现场基本买不到；③ 里亚托、圣马可一带人流比平时大得多，2 线船舱很挤，背包背前面。动线：S. Lucia 出站过宪法桥到 Piazzale Roma，People Mover 一站到 Tronchetto 岛酒店放行李（约 15 分钟），再回 Tronchetto 码头上 2 线沿大运河到里亚托——这一程本身就是游览。高精力版里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。大教堂订 14:30 前后时段（周三开到 17:15），15:35 逛广场，16:10 进总督宫，17:45 看叹息桥，18:05 从 San Marco 码头坐 2 线回酒店。通票今天激活。', food: ['f_domori', 'f_dalmoro']
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】1/27–1/29 整段都在威尼斯狂欢节（2027/1/23–2/9）里，这三件事必须提前办：① 水上巴士通票在 Venezia Unica 官网或 App 提前买（48 小时约 €35、72 小时约 €45，以官网为准），别到码头排队；② 圣马可大教堂和总督宫都要提前订好时段票，狂欢节期间现场基本买不到；③ 里亚托、圣马可一带人流比平时大得多，2 线船舱很挤，背包背前面。动线：S. Lucia 出站过宪法桥到 Piazzale Roma，People Mover 一站到 Tronchetto 岛酒店放行李（约 15 分钟），再回 Tronchetto 码头上 2 线沿大运河到里亚托——这一程本身就是游览。高精力版里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。大教堂改为不预约、主殿免票排队入场（约 1 小时），15:35 逛广场，16:00 沉船书店，16:25 看总督宫外观和叹息桥（内部挪到明天上午开门第一场），17:00 从 San Marco 码头坐 2 线回酒店。通票今天中午激活，48 小时够用到 1/29 上午离岛。', food: ['f_domori', 'f_dalmoro']
     },
     {
-      n: 11, city: 'venice', title: '上午玻璃岛 · 下午彩色岛 · 傍晚学院桥', liteTitle: '外岛半日：彩色岛 + 学院桥',
-      sub: '上午 Murano 玻璃岛（09:40–11:10）→ 12 线到 Burano 彩色岛（11:50–13:20，含午饭）→ 回主岛 → 傍晚学院桥看日落 → 圣玛格丽特广场吃 cicchetti',
-      liteSub: '睡到自然醒 → 12 线直达 Burano 彩色岛 → 下午回主岛 → 学院桥',
-      stops: ['murano', 'burano', 'accademia_bridge', 'santa_margherita'],
-      lite: ['murano', 'burano', 'accademia_bridge'],
-      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】这天继续用前一天激活的水上巴士通票（外岛线也在通票里）。狂欢节期间 12 线比平时更满，尽量坐早班。动线：09:00 出门 → P.le Roma 上 3 线 → Murano（约 30 分）→ 逛 1.5 小时 → 12 线到 Burano（30 分）→ 午饭 + 逛 1.5 小时 → 12 线回 Fondamente Nove（40 分）→ 步行或 1 线到学院桥（16:40）→ 看日落（1 月约 17:00）→ 走到圣玛格丽特广场吃晚饭 → 18:15 往回走，18:50 前到酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
+      n: 11, city: 'venice', title: '总督宫 · 玻璃岛 · 彩色岛 · 学院桥', liteTitle: '总督宫 · 玻璃岛 · 彩色岛',
+      sub: '09:30 总督宫（开门第一场）→ 穆拉诺玻璃岛 → 布拉诺彩色岛（缩到 1 小时）→ 回主岛 → 傍晚学院桥看日落 → 圣玛格丽特广场吃 cicchetti',
+      liteSub: '总督宫 → 穆拉诺 → 布拉诺 → 学院桥日落',
+      stops: ['doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'],
+      lite: ['doge_palace', 'murano', 'burano', 'accademia_bridge'],
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】这天继续用前一天激活的水上巴士通票（外岛线也在通票里）。狂欢节期间 12 线比平时更满，尽量坐早班。动线：08:50 出门 → 2 线到圣马可 → 09:30 总督宫（1.5 小时，开门第一场人最少）→ 11:30 午饭 → 12:15 3 线去穆拉诺（35 分）→ 逛 1.5 小时 → 12 线到布拉诺（30 分）→ 逛 1 小时 → 12 线回 Fondamente Nove（40 分）→ 步行到学院桥（16:50）→ 看日落（1 月约 17:15）→ 走到圣玛格丽特广场吃晚饭 → 18:15 往回走，18:50 前到酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
     },
     {
       n: 12, city: 'milan', title: '上午高铁去米兰 · 下午大教堂',
@@ -922,12 +983,12 @@ window.TRIP = (function () {
       stay: '米兰', note: '早上不再进主岛折返：退房后 People Mover + 步行 15 分钟到 S. Lucia，坐 12:10 的高铁（两个版本同一班车），14:35 到米兰。Centrale 坐 M2 到 Cadorna 换 M1 到 Bisceglie（约 40 分钟）放行李，再坐 M1 直达 Duomo（20 分钟）。大教堂屋顶趁天亮先上，17:45 拱廊走一圈，18:20 步行 15 分钟到 Via Turati 30 的 **Biancolatte** 吃晚饭（早午餐/甜品/晚餐都做，可官网订位），20:10 从 Duomo 坐 M1 回酒店。', food: ['f_luini', 'f_camparino']
     },
     {
-      n: 13, city: 'milan', title: '斯福尔扎 · 森皮奥内 · 布雷拉', liteTitle: '斯福尔扎城堡 · 布雷拉',
-      sub: '斯福尔扎城堡 → 森皮奥内公园 → 和平门 → 布雷拉美术馆 → 布雷拉区',
-      liteSub: '斯福尔扎城堡 → 森皮奥内公园 → 中午回酒店',
-      stops: ['sforza', 'sempione', 'brera', 'brera_district'],
-      lite: ['sforza', 'sempione', 'brera'],
-      stay: '米兰', note: '【2026-12-10 删斯卡拉】剧院博物馆确实鸡肋——除非真看演出，展厅和包厢几分钟就看完，删掉。换成往北的一段：09:00 斯福尔扎城堡（1.5 小时）→ 10:40 穿森皮奥内公园 → 11:10 和平门（Arco della Pace）拍照 → 11:40 折回往东 → 12:20 午饭 → 13:10 布雷拉美术馆（2 小时）→ 15:20 布雷拉区逛店 → 16:20 回酒店。', food: []
+      n: 13, city: 'milan', title: '斯福尔扎 · 森皮奥内 · 布雷拉 · 斯卡拉', liteTitle: '斯福尔扎 · 布雷拉 · 斯卡拉',
+      sub: '斯福尔扎城堡 → 森皮奥内公园 → 和平门 → 布雷拉美术馆 → 布雷拉区 → 斯卡拉歌剧院博物馆',
+      liteSub: '斯福尔扎城堡 → 森皮奥内公园 → 布雷拉 → 斯卡拉',
+      stops: ['sforza', 'sempione', 'brera', 'brera_district', 'scala'],
+      lite: ['sforza', 'sempione', 'brera', 'scala'],
+      stay: '米兰', note: '【2026-12-13 加回斯卡拉】你们要求加回，就加。上午照旧往北走一段：09:00 斯福尔扎城堡（1.5 小时）→ 10:40 穿森皮奥内公园 → 11:10 和平门（Arco della Pace）拍照 → 11:40 折回往东 → 12:20 午饭 → 13:10 布雷拉美术馆（2 小时）→ 15:20 布雷拉区逛店（40 分钟）→ 16:05 步行 8 分钟到斯卡拉 → 16:15 斯卡拉歌剧院博物馆（1 小时，17:00 停止入场，€12）→ 17:20 从 Duomo 坐 M1 回酒店。', food: []
     },
     {
       n: 14, city: 'milan', title: '最后的晚餐 · 运河古董市集', liteTitle: '最后的晚餐 · 运河',
@@ -964,23 +1025,23 @@ window.TRIP = (function () {
     rome: [
       { day: 1, stops: ['spagna', 'trevi', 'pantheon', 'navona'], mode: '机场快线 + 地铁 A 线回酒店' },
       { day: 2, stops: ['vatican_museums', 'sanpietro', 'castel_sant_angelo'], mode: '地铁 A 线 Cornelia → Cipro，步行串完，Lepanto 回', liteMode: '地铁 A 线来回 + 步行' },
-      { day: 3, stops: ['colosseo', 'foro', 'palatino', 'bocca_verita', 'circus_maximus'], mode: '地铁 A→B 线去，步行串完，B→A 线回', liteMode: '地铁 A→B 线去，步行，B→A 线回' },
-      { day: 4, stops: ['borghese', 'borghese_park', 'piazza_popolo', 'santa_maria_popolo'], mode: '地铁 A 线 Spagna 去，一路下坡步行，Flaminio 回', liteMode: '地铁 A 线 Spagna 来回，中间步行' },
-      { day: 5, stops: ['campo_fiori', 'jewish_ghetto', 'campidoglio'], mode: '地铁 A 线去，步行串完，傍晚再出来去 Trastevere', liteMode: '地铁 A 线去，步行，下午回酒店' }
+      { day: 3, stops: ['colosseo', 'foro', 'palatino', 'bocca_verita', 'circus_maximus', 'campidoglio'], mode: '地铁 A→B 线去，步行串完，下山到 Venezia 坐 8 路回', liteMode: '地铁 A→B 线去，步行，B→A 线回' },
+      { day: 4, stops: ['borghese', 'borghese_park', 'piazza_popolo', 'santa_maria_popolo', 'via_coronari'], mode: '地铁 A 线 Spagna 去，一路下坡步行到圣天使桥，Lepanto 回', liteMode: '地铁 A 线 Spagna 来回，中间步行' },
+      { day: 5, stops: ['campo_fiori', 'terme_caracalla', 'san_giovanni_laterano', 'palazzo_massimo'], mode: 'A 线去鲜花广场，步行到卡拉卡拉，B→A 线串拉特朗和 Termini，A 线回', liteMode: 'A 线去，B→A 线回来' }
     ],
     florence: [
-      { day: 6, stops: ['duomo_fi', 'campanile', 'ponte_vecchio'], mode: '地铁 + 高铁 → 酒店放行李 → 步行穿老城，T1 电车回酒店', liteMode: '地铁 + 高铁 → 酒店放行李 → 步行，T1 电车回酒店' },
+      { day: 6, stops: ['ponte_vecchio', 'duomo_fi', 'campanile'], mode: '地铁 + 高铁 → 酒店放行李 → 先过老桥逛店，再回大教堂，T1 电车回酒店', liteMode: '地铁 + 高铁 → 酒店放行李 → 步行，T1 电车回酒店' },
       { day: 7, stops: ['uffizi', 'signoria', 'vecchio', 'santa_croce', 'duomo_fi'], mode: '步行串完，回大教堂登穹顶，T1 电车回酒店' },
       { day: 8, stops: ['mercato_centrale', 'oltrarno', 'san_miniato', 'michelangelo'], mode: '上午中央市场，下午过河，12 / 13 路公交下山' },
       { day: 9, stops: ['accademia', 'pitti', 'boboli'], mode: '步行去学院美术馆，过河到皮蒂宫，T1 电车回酒店' }
     ],
     venice: [
       { day: 10, stops: ['rialto', 'san_marco', 'basilica_sm', 'doge_palace', 'sospiri'], mode: '高铁 → People Mover 到酒店 → 水上巴士 2 线沿大运河 → 步行 → 2 线回', liteMode: '高铁 → People Mover 到酒店 → 水上巴士 2 线直达 San Marco → 2 线回' },
-      { day: 11, stops: ['murano', 'burano', 'accademia_bridge', 'santa_margherita'], mode: '水上巴士（3 线 Murano → 12 线 Burano → 回主岛 → 步行学院桥）', liteMode: '水上巴士 12 线直达 Burano → 回主岛学院桥' }
+      { day: 11, stops: ['doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'], mode: '水上巴士 2 线到圣马可 → 总督宫 → 3 线 Murano → 12 线 Burano → 回主岛 → 步行学院桥', liteMode: '2 线圣马可 → 3 线 Murano → 12 线 Burano → 回主岛' }
     ],
     milan: [
       { day: 12, stops: ['duomo_mi', 'galleria'], mode: '高铁 → 地铁 M2 + M1 先回酒店放行李 → M1 直达 Duomo 来回' },
-      { day: 13, stops: ['sforza', 'sempione', 'brera', 'brera_district'], mode: '地铁 M1 去 Cairoli，向北穿公园，步行回 Brera，M2 + M1 回', liteMode: '地铁 M1 来回 + 步行' },
+      { day: 13, stops: ['sforza', 'sempione', 'brera', 'brera_district', 'scala'], mode: '地铁 M1 去 Cairoli，向北穿公园，步行回 Brera 再到斯卡拉，M1 Duomo 回', liteMode: '地铁 M1 来回 + 步行' },
       { day: 14, stops: ['santa_maria_grazie', 'cenacolo', 'navigli'], mode: 'M1 去 Conciliazione，2 路电车到运河区，M2 Porta Genova 回' },
       { day: 15, stops: ['corso_buenos_aires', 'san_bernardino'], mode: 'M1 到 San Babila，步行沿大道往南，Duomo 一带收尾，M1 回', liteMode: '地铁 M1 来回 + 步行' },
       { day: 16, stops: ['milan', 'cadorna', 'mxp'], mode: '地铁 M1 + Malpensa Express' }
@@ -995,6 +1056,18 @@ window.TRIP = (function () {
      时间是 1 月平日的经验值，地铁、电车按白天班次估，出行前用 Google Maps 实时查一下 */
   const hops = {
     // —— 罗马（酒店在 A 线 Cornelia 站旁）——
+    'campo_fiori>terme_caracalla': { sum: '步行 30 分钟，或打车', min: 30,
+      steps: [['walk', '沿 Via di S. Teodoro 往南，过 Circo Massimo 一侧', 28], ['walk', '到 Viale delle Terme di Caracalla 52 入口', 2]],
+      alt: 'B 线 Colosseo 绕行不顺；直接打车约 10 分钟更省力', taxi: 10 },
+    'terme_caracalla>palazzo_massimo': { sum: '地铁 B 线 Circo Massimo → Termini', min: 22,
+      steps: [['walk', '步行 8 分到 Circo Massimo 站', 8], ['metro', 'B 线 → Termini，3 站', 7], ['walk', '出站步行 4 分到马西莫宫', 5]],
+      alt: '打车约 12 分钟', taxi: 12 },
+    'san_giovanni_laterano>palazzo_massimo': { sum: '地铁 A 线 S. Giovanni → Termini', min: 12,
+      steps: [['walk', '步行 4 分到 S. Giovanni 站', 4], ['metro', 'A 线 → Termini，2 站', 4], ['walk', '步行 4 分到马西莫宫', 4]],
+      alt: '步行 1.8 km 约 25 分钟；打车约 10 分钟', taxi: 10 },
+    'doge_palace>murano': { sum: '水上巴士：步行到 Fondamente Nove，12 线到 Murano', min: 45,
+      steps: [['walk', '步行 12 分到 Fondamente Nove', 12], ['boat', '12 线 → Murano Colonna，约 30 分', 30]],
+      alt: 'San Zaccaria 坐 4.1 / 4.2 线也行，约 35 分钟；先看班次再走', taxi: '水上出租约 15 分钟，价格很贵，不建议' },
     'fco>termini': { sum: 'Leonardo Express 机场快线', min: 45,
       steps: [['walk', '出关后跟 Treni 标志走到机场火车站', 10], ['train', 'Leonardo Express 直达 Termini，中途不停，€14', 32]],
       alt: 'FL1 区域火车（约 €8）到 Trastevere / Ostiense，不进 Termini，再转车不顺路',
