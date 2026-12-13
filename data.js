@@ -534,10 +534,10 @@ window.TRIP = (function () {
       coord: [45.4342108, 12.3405920],
       name: '总督宫', it: 'Palazzo Ducale', cat: '博物馆', dur: '1.5–2 小时',
       desc: '威尼斯共和国千年的权力中心，哥特式立面像蕾丝。内部有黄金阶梯、大议会厅（丁托列托的《天堂》是世界上最大的油画之一），以及从宫殿通向监狱、正是叹息桥内部的那段路。',
-      hours: '09:00–19:00（最后入场 18:00）', price: '约 €30（含 Correr 博物馆联票）',
-      booking: { level: 'recommended', label: '建议预约', url: 'https://palazzoducale.visitmuve.it' },
+      hours: '11/1–3/31 冬季 09:00–18:00，最后入场 17:00', price: '现场 €35 / 线上 €30（提前 30 天以上）；优惠 €15',
+      booking: { level: 'recommended', label: '线上买更便宜，无时段', url: 'https://muve.vivaticket.it/it/tour/palazzo-ducale/2478', note: '一张票含圣马可广场四馆：总督宫 + Correr + 考古博物馆 + 马尔恰纳图书馆大厅。按日期进，不选时段；12/29 前买才是 €30，之后 €35' },
       access: '圣马可广场东侧，大教堂步行 2 分钟',
-      tip: '买联票可走预约通道，避开广场长队。叹息桥是从里面走过的，不是在外面看。'
+      tip: '优惠票 €15 适用于 15–25 岁学生、6–14 岁、65 岁以上。叹息桥是从宫殿内部走过的，不是在外面看。'
     },
     {
       id: 'santa_margherita', key: 'santa_margherita', city: 'venice', base: 'venice',
