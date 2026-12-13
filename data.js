@@ -664,7 +664,7 @@ window.TRIP = (function () {
       desc: '公元 216 年落成的巨型浴场，能同时容纳 1600 人洗浴，是罗马保存最完整的帝国建筑群之一。地面只剩残墙和巨大的拱厅，看的是体量本身。地下的锅炉房、磨坊和密特拉神庙只在不定期夜间专场开放。',
       hours: '周二–周日 09:00 起，冬季约 16:30 停止入场；周一闭馆',
       price: '€8（优惠 €2）· 实名票，只在 museiitaliani 官网/app 或现场买',
-      booking: { level: 'none' },
+      booking: { level: 'recommended', label: '现场或官网买，无时段', note: '没有导览和免排队服务；票实名，买时填护照名' },
       tip: '没有导览和免排队服务；入口在 Viale delle Terme di Caracalla 52，B 线 Circo Massimo 站步行 8 分'
     },
     {
@@ -674,7 +674,7 @@ window.TRIP = (function () {
       desc: '罗马国家博物馆四个馆里最好的一个，就在 Termini 站旁边。镇馆的是《掷铁饼者》罗马摹本、奥古斯都像和利维亚别墅的整间湿壁画。一票通用四个馆，一周内有效。',
       hours: '周二–周日 09:00–19:00，18:00 停止入场；周一闭馆',
       price: '€15 一票四馆，一周有效（Crypta Balbi 暂停开放）',
-      booking: { level: 'none' },
+      booking: { level: 'recommended', label: '现场或官网买，无时段', note: '周一闭馆；票一周内有效，可分开逛四个馆' },
       tip: '同一张票还能进阿尔滕普斯宫（纳沃纳旁边）、戴克里先浴场（Termini 站内）'
     },
     {
@@ -714,7 +714,7 @@ window.TRIP = (function () {
       desc: '1778 年开幕的歌剧院，威尔第和托斯卡尼尼的舞台。旁边就是剧院博物馆，藏有手稿、服装、肖像和乐器，凭博物馆票可以从三楼包厢望进剧场内部。',
       hours: '博物馆每天 09:30–17:30，最后入场 17:00',
       price: '博物馆 €12（优惠 €8）；剧场只有无排练、无演出时才可看',
-      booking: { level: 'none' },
+      booking: { level: 'recommended', label: '现场或官网买，无时段', note: '每天 09:30–17:30，最后入场 17:00；1 月是演出季，看戏要另买票' },
       tip: '从布雷拉步行 8 分钟；1 月是演出季，晚上有场次可另行购票'
     },
     {
@@ -960,20 +960,20 @@ window.TRIP = (function () {
     },
     {
       n: 10, city: 'venice', title: '高铁去威尼斯 · 大运河到圣马可',
-      sub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线沿大运河到里亚托 → 圣马可大教堂（免票排队）→ 沉船书店 → 总督宫外观 → 叹息桥',
-      liteSub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线直达圣马可 → 大教堂 → 叹息桥',
+      sub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线沿大运河到里亚托 → 圣马可广场（大教堂只看外观）→ 沉船书店 → 总督宫外观 → 叹息桥',
+      liteSub: '09:20 发车 → 11:30 到 S. Lucia → 酒店放行李 → 2 线直达圣马可广场 → 里亚托 → 叹息桥',
       stops: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace', 'sospiri'],
       lite: ['sl', 'rialto', 'san_marco', 'basilica_sm', 'doge_palace'],
       legs: ['l_smn_sl'],
-      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】1/27–1/29 整段都在威尼斯狂欢节（2027/1/23–2/9）里，这三件事必须提前办：① 水上巴士通票在 Venezia Unica 官网或 App 提前买（48 小时约 €35、72 小时约 €45，以官网为准），别到码头排队；② 圣马可大教堂和总督宫都要提前订好时段票，狂欢节期间现场基本买不到；③ 里亚托、圣马可一带人流比平时大得多，2 线船舱很挤，背包背前面。动线：S. Lucia 出站过宪法桥到 Piazzale Roma，People Mover 一站到 Tronchetto 岛酒店放行李（约 15 分钟），再回 Tronchetto 码头上 2 线沿大运河到里亚托——这一程本身就是游览。高精力版里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。大教堂改为不预约、主殿免票排队入场（约 1 小时），15:35 逛广场，16:00 沉船书店，16:25 看总督宫外观和叹息桥（内部挪到明天上午开门第一场），17:00 从 San Marco 码头坐 2 线回酒店。通票今天中午激活，48 小时够用到 1/29 上午离岛。', food: ['f_domori', 'f_dalmoro']
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】1/27–1/29 整段都在威尼斯狂欢节（2027/1/23–2/9）里，这三件事必须提前办：① 水上巴士通票在 Venezia Unica 官网或 App 提前买（48 小时约 €35、72 小时约 €45，以官网为准），别到码头排队；② 圣马可大教堂和总督宫都要提前订好时段票，狂欢节期间现场基本买不到；③ 里亚托、圣马可一带人流比平时大得多，2 线船舱很挤，背包背前面。动线：S. Lucia 出站过宪法桥到 Piazzale Roma，People Mover 一站到 Tronchetto 岛酒店放行李（约 15 分钟），再回 Tronchetto 码头上 2 线沿大运河到里亚托——这一程本身就是游览。高精力版里亚托下船吃午饭、步行 10 分钟到圣马可；低精力版直接坐到 San Marco。大教堂不再现场排队——**2025 年 7 月起改为线上实名时段票**（约 €10），现场不卖，所以挪到 1/28 一起买；这天只看广场和外观（45 分钟），16:00 沉船书店，16:25 看总督宫外观和叹息桥，17:00 从 San Marco 码头坐 2 线回酒店。通票今天中午激活，48 小时够用到 1/29 上午离岛。', food: ['f_domori', 'f_dalmoro']
     },
     {
-      n: 11, city: 'venice', title: '总督宫 · 玻璃岛 · 彩色岛 · 学院桥', liteTitle: '总督宫 · 玻璃岛 · 彩色岛',
-      sub: '09:30 总督宫（开门第一场）→ 穆拉诺玻璃岛 → 布拉诺彩色岛（缩到 1 小时）→ 回主岛 → 傍晚学院桥看日落 → 圣玛格丽特广场吃 cicchetti',
-      liteSub: '总督宫 → 穆拉诺 → 布拉诺 → 学院桥日落',
-      stops: ['doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'],
-      lite: ['doge_palace', 'murano', 'burano', 'accademia_bridge'],
-      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】这天继续用前一天激活的水上巴士通票（外岛线也在通票里）。狂欢节期间 12 线比平时更满，尽量坐早班。动线：08:50 出门 → 2 线到圣马可 → 09:30 总督宫（1.5 小时，开门第一场人最少）→ 11:30 午饭 → 12:15 3 线去穆拉诺（35 分）→ 逛 1.5 小时 → 12 线到布拉诺（30 分）→ 逛 1 小时 → 12 线回 Fondamente Nove（40 分）→ 步行到学院桥（16:50）→ 看日落（1 月约 17:15）→ 走到圣玛格丽特广场吃晚饭 → 18:15 往回走，18:50 前到酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
+      n: 11, city: 'venice', title: '圣马可 · 总督宫 · 玻璃岛 · 彩色岛', liteTitle: '圣马可 · 总督宫 · 外岛',
+      sub: '09:00 圣马可大教堂（时段票）→ 09:55 总督宫 → 穆拉诺玻璃岛 → 布拉诺彩色岛（缩到 1 小时）→ 回主岛 → 傍晚学院桥看日落 → 圣玛格丽特广场吃 cicchetti',
+      liteSub: '圣马可 → 总督宫 → 穆拉诺 → 布拉诺 → 学院桥日落',
+      stops: ['san_marco', 'basilica_sm', 'doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'],
+      lite: ['san_marco', 'basilica_sm', 'doge_palace', 'murano', 'burano', 'accademia_bridge'],
+      stay: '威尼斯', note: '【2026-12-10 狂欢节提醒】这天继续用前一天激活的水上巴士通票（外岛线也在通票里）。狂欢节期间 12 线比平时更满，尽量坐早班。动线：08:20 出门 → 2 线到圣马可 → 09:00 圣马可大教堂（45 分钟，线上实名时段票）→ 09:55 总督宫（1.5 小时，同一广场步行 1 分钟）→ 11:50 午饭 → 12:35 3 线去穆拉诺（35 分）→ 逛 1.5 小时 → 12 线到布拉诺（30 分）→ 逛 1 小时 → 12 线回 Fondamente Nove（40 分）→ 步行到学院桥（17:25）→ 看日落（1 月约 17:15）→ 走到圣玛格丽特广场吃晚饭 → 18:15 往回走，18:50 前到酒店。12 线班次 30–60 分钟一班，到 Burano 码头先拍下回程时刻。', food: []
     },
     {
       n: 12, city: 'milan', title: '上午高铁去米兰 · 下午大教堂',
@@ -1036,8 +1036,8 @@ window.TRIP = (function () {
       { day: 9, stops: ['accademia', 'pitti', 'boboli'], mode: '步行去学院美术馆，过河到皮蒂宫，T1 电车回酒店' }
     ],
     venice: [
-      { day: 10, stops: ['rialto', 'san_marco', 'basilica_sm', 'doge_palace', 'sospiri'], mode: '高铁 → People Mover 到酒店 → 水上巴士 2 线沿大运河 → 步行 → 2 线回', liteMode: '高铁 → People Mover 到酒店 → 水上巴士 2 线直达 San Marco → 2 线回' },
-      { day: 11, stops: ['doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'], mode: '水上巴士 2 线到圣马可 → 总督宫 → 3 线 Murano → 12 线 Burano → 回主岛 → 步行学院桥', liteMode: '2 线圣马可 → 3 线 Murano → 12 线 Burano → 回主岛' }
+      { day: 10, stops: ['rialto', 'san_marco', 'sospiri'], mode: '高铁 → People Mover 到酒店 → 水上巴士 2 线沿大运河 → 步行 → 2 线回', liteMode: '高铁 → People Mover 到酒店 → 水上巴士 2 线到圣马可广场 → 2 线回' },
+      { day: 11, stops: ['basilica_sm', 'doge_palace', 'murano', 'burano', 'accademia_bridge', 'santa_margherita'], mode: '2 线到圣马可 → 圣马可 + 总督宫 → 3 线 Murano → 12 线 Burano → 回主岛 → 步行学院桥', liteMode: '2 线圣马可 → 3 线 Murano → 12 线 Burano → 回主岛' }
     ],
     milan: [
       { day: 12, stops: ['duomo_mi', 'galleria'], mode: '高铁 → 地铁 M2 + M1 先回酒店放行李 → M1 直达 Duomo 来回' },
