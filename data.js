@@ -222,8 +222,8 @@ window.TRIP = (function () {
       id: 'pantheon', tier: 'must', key: 'pantheon', city: 'rome', base: 'rome',
       name: '万神殿', it: 'Pantheon', cat: '教堂', dur: '45 分钟',
       desc: '哈德良在公元 118–125 年重建的异教神庙，穹顶直径 43.3 米，与室内高度完全相等——一个完美的球体刚好塞进这间屋子。顶部 9 米宽的圆孔是唯一的采光口，雨天雨丝会直接落在大理石地面上。',
-      hours: '09:00–19:00（周日 09:00–18:00），弥撒时段不对游客开放', price: '€5',
-      booking: { level: 'recommended', label: '建议在线购票', url: 'https://www.pantheonroma.com/', note: '现场排队约 10–30 分钟，线上票可直接进。' },
+      hours: '09:00–19:00（周日 09:00–18:00），弥撒时段不对游客开放', price: '€7',
+      booking: { level: 'recommended', label: '线上按时段买，现场也能买', url: 'https://portale.museiitaliani.it', note: '2026 年起 €7/人，按 1 小时时段；现场排队约 10–30 分钟，线上票直接进。' },
       access: '地铁 A 线 Barberini 步行 10 分钟；纳沃纳广场步行 5 分钟', tip: '拉斐尔葬在这里。雨天进去看雨丝穿过圆孔落下，是罗马最独特的体验之一。'
     },
     {
@@ -271,8 +271,8 @@ window.TRIP = (function () {
       id: 'borghese', tier: 'must', key: 'borghese', city: 'rome', base: 'rome',
       name: '博尔盖塞美术馆', it: 'Galleria Borghese', cat: '博物馆', dur: '2 小时',
       desc: '一座私人收藏的密度奇迹：贝尔尼尼的《阿波罗与达芙妮》把少女变成月桂树的瞬间刻在石头上，卡拉瓦乔的《大卫与歌利亚》就在隔壁。馆内只放 360 人，任何时刻都有足够的空间站在作品前面。',
-      hours: '周二至周日 09:00–19:00（末场约 17:00），周一、1/1、12/25 闭馆；两小时一场，场次固定', price: '€15 + €2 预订费',
-      booking: { level: 'required', label: '必须预约场次', url: 'https://galleriaborghese.cultura.gov.it/', note: '官网已从 beniculturali.it 迁到 cultura.gov.it，旧链接打不开。场次制、每场限流约 360 人，旺季提前 2–3 周；迟到不得入场。' },
+      hours: '周二至周日 09:00–19:00（末场约 17:00），周一、1/1、12/25 闭馆；两小时一场，场次固定', price: '€16 + €2 预订费 = €18',
+      booking: { level: 'required', label: '必须预约场次', url: 'https://galleriaborghese.cultura.gov.it/', note: '2026-12-22 核对：官网就是 galleriaborghese.cultura.gov.it（不在 museiitaliani）。整点场次，每场 180 人；必须预约，免费票也要订；电话 +39 06 32810。' },
       access: '地铁 A 线 Spagna 步行 15 分钟，穿过博尔盖塞公园；公交 910 路', tip: '一定要订 09:00 第一场，出馆正好在公园散步。相机背包需寄存。'
     },
     {
@@ -361,8 +361,8 @@ window.TRIP = (function () {
       id: 'accademia', tier: 'must', key: 'accademia', city: 'florence', base: 'florence',
       name: '学院美术馆（大卫像）', short: '学院美术馆', it: 'Galleria dell\'Accademia', cat: '博物馆', dur: '1.5 小时',
       desc: '米开朗基罗 29 岁时用一块被废弃的 5.2 米大理石凿出的《大卫》，原本要站在大教堂屋顶上。1504 年它被放在领主广场，1873 年搬进这里保护。通往大卫的走廊两侧摆着几件未完成的「奴隶」，更能看出他的凿法。',
-      hours: '周二至周日 08:15–18:50，周一、1/1、12/25 闭馆', price: '€16（线上预约含手续费）；18 岁以下免费',
-      booking: { level: 'required', label: '必须预约时段', url: 'https://www.galleriaaccademiafirenze.it/', note: '旺季当天票几乎为零，提前一周订。' },
+      hours: '周二至周日 08:15–18:50，周一、1/1、12/25 闭馆', price: '2026-12-15 起：现场 €23，线上 €27（含 €4 预订费）',
+      booking: { level: 'required', label: '必须预约时段', url: 'https://www.galleriaaccademiafirenze.it/tickets/', note: '2026-12-22 核对：官方票务只有 B-Ticket（tsproduction=4）和电话 +39 055 294883（加 €4）。无预约排队可能很长。' },
       access: '从大教堂步行 5 分钟，Via Ricasoli 街', tip: '选 08:15 第一场，能空场站在大卫脚下；馆不大，1.5 小时足够。'
     },
     {
