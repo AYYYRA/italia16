@@ -577,7 +577,7 @@ window.TRIP = (function () {
       id: 'brera', key: 'brera', city: 'milan', base: 'milan',
       name: '布雷拉美术馆', it: 'Pinacoteca di Brera', cat: '博物馆', dur: '2 小时',
       desc: '米兰最重要的绘画收藏，威尼斯画派和伦巴第画派的主场。拉斐尔的《圣母的婚礼》是镇馆之作，卡拉瓦乔的《以马忤斯的晚餐》、曼特尼亚的《哀悼基督》都在同一层。美术馆所在的街区本身是米兰最有味道的文艺区。',
-      hours: '周二至周日 08:30–19:15，周一闭馆', price: '€15',
+      hours: '周二至周日 08:30–19:15，周一闭馆', price: 'La Grande Brera €25（含 Pinacoteca + Palazzo Citterio，7 天有效）；普通票 €15',
       booking: { level: 'recommended', label: '建议预约', url: 'https://pinacotecabrera.org/', note: '现场通常不排长队，但旺季建议线上。' },
       access: '地铁 M2 Lanza 站步行 5 分钟；M3 Montenapoleone 站 7 分钟', tip: '周边 Brera 街区的小酒馆晚上很热闹，看完展正好吃饭。'
     },
